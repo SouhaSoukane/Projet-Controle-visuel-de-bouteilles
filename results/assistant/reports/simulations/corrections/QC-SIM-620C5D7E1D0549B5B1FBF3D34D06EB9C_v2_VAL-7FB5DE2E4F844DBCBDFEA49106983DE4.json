@@ -1,0 +1,61 @@
+{
+    "identification": {
+        "rapport_id": "QC-SIM-620C5D7E1D0549B5B1FBF3D34D06EB9C",
+        "date_creation_utc": "2026-12-23T10:31:44.798683+00:00",
+        "type_rapport": "Simulation de correction",
+        "source_resultats": "assistant/metrics/cpu_test_individual_results.csv",
+        "simulation": true
+    },
+    "produit": {
+        "categorie": "Bouteille",
+        "image": "007.png",
+        "chemin": "/content/drive/MyDrive/GenAI_Quality_Lab/data/bottle/test/broken_small/007.png"
+    },
+    "systeme_detection": {
+        "modele": "ResNet18_kNN_Bottle",
+        "extracteur": "ResNet18",
+        "algorithme": "k-NN",
+        "nombre_voisins": 5,
+        "distance": "Euclidienne",
+        "device": "cpu"
+    },
+    "resultats": {
+        "score_anomalie": 4.286731910705567,
+        "seuil_decision": 5.1258111000061035,
+        "ecart_au_seuil": -0.8390791893005369,
+        "prediction": 0,
+        "decision_automatique": "Conforme",
+        "alerte_anomalie": false
+    },
+    "validation_humaine": {
+        "validation_id": "VAL-7FB5DE2E4F844DBCBDFEA49106983DE4",
+        "statut": "Validation simulée",
+        "operateur": "OP_TEST_002",
+        "decision_finale": "Défectueux",
+        "type_intervention": "Correction",
+        "commentaire": "Correction simulée à partir de l'annotation MVTec. Une petite cassure est présente sur le produit initialement classé comme conforme.",
+        "date_validation": "2026-12-23T10:32:03.713605+00:00",
+        "simulation": true
+    },
+    "tracabilite": {
+        "statut_rapport": "Validation simulée",
+        "version_rapport": 2,
+        "date_creation_utc": "2026-12-23T10:31:44.798683+00:00",
+        "validation_obligatoire": true,
+        "decision_modifiee": true,
+        "historique": [
+            {
+                "evenement_id": "VAL-7FB5DE2E4F844DBCBDFEA49106983DE4",
+                "date_utc": "2026-12-23T10:32:03.713605+00:00",
+                "operateur": "OP_TEST_002",
+                "type_intervention": "Correction",
+                "decision_automatique": "Conforme",
+                "decision_finale": "Défectueux",
+                "decision_modifiee": true,
+                "commentaire": "Correction simulée à partir de l'annotation MVTec. Une petite cassure est présente sur le produit initialement classé comme conforme.",
+                "simulation": true
+            }
+        ],
+        "date_derniere_modification_utc": "2026-12-23T10:32:03.713605+00:00"
+    }
+}

@@ -1,0 +1,35 @@
+Fonction,Dependance,Categorie,Type,Disponible_ou_source_presente
+apply_quality_rules,assistant_k,Variable globale,int,True
+apply_quality_rules,assistant_threshold,Variable globale,float,True
+apply_quality_rules,deepcopy,Objet appelable,function,True
+apply_quality_rules,np,Bibliothèque,module,True
+contains_pattern,re,Bibliothèque,module,True
+detect_repetition,remove_final_punctuation,Fonction du projet,function,True
+generate_fallback_interpretation,apply_quality_rules,Fonction du projet,function,True
+matches_allowed_pattern,re,Bibliothèque,module,True
+normalize_quality_text,re,Bibliothèque,module,True
+normalize_quality_text,unicodedata,Bibliothèque,module,True
+normalize_verifier_text,re,Bibliothèque,module,True
+normalize_verifier_text,unicodedata,Bibliothèque,module,True
+remove_final_punctuation,re,Bibliothèque,module,True
+split_quality_sentences,re,Bibliothèque,module,True
+verify_conclusion_sentence,matches_allowed_pattern,Fonction du projet,function,True
+verify_conclusion_sentence,remove_final_punctuation,Fonction du projet,function,True
+verify_llm_interpretation_v2,CERTAINTY_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,FORBIDDEN_ACTION_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,FORBIDDEN_DEFECT_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,FORBIDDEN_LOCATION_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,FORBIDDEN_SEVERITY_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,NEGATIVE_VALIDATION_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,apply_quality_rules,Fonction du projet,function,True
+verify_llm_interpretation_v2,contains_pattern,Fonction du projet,function,True
+verify_llm_interpretation_v2,deepcopy,Objet appelable,function,True
+verify_llm_interpretation_v2,detect_repetition,Fonction du projet,function,True
+verify_llm_interpretation_v2,generate_fallback_interpretation,Fonction du projet,function,True
+verify_llm_interpretation_v2,normalize_verifier_text,Fonction du projet,function,True
+verify_llm_interpretation_v2,re,Bibliothèque,module,True
+verify_llm_interpretation_v2,split_quality_sentences,Fonction du projet,function,True
+verify_llm_interpretation_v2,verify_conclusion_sentence,Fonction du projet,function,True
+verify_llm_interpretation_v2,verify_score_sentence,Fonction du projet,function,True
+verify_score_sentence,matches_allowed_pattern,Fonction du projet,function,True
+verify_score_sentence,remove_final_punctuation,Fonction du projet,function,True

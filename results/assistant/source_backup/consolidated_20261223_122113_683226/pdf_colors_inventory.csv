@@ -1,0 +1,15 @@
+Couleur,Hexadecimal,Rouge,Vert,Bleu,Opacite
+navy,0x15324b,0.0824,0.1961,0.2941,1
+primary,0x174a73,0.0902,0.2902,0.451,1
+light_blue,0xeaf3fa,0.9176,0.9529,0.9804,1
+green,0x24734d,0.1412,0.451,0.302,1
+light_green,0xeaf6ef,0.9176,0.9647,0.9373,1
+red,0xb83232,0.7216,0.1961,0.1961,1
+light_red,0xfcecec,0.9882,0.9255,0.9255,1
+orange,0xd97706,0.851,0.4667,0.0235,1
+light_orange,0xfff4e5,1.0,0.9569,0.898,1
+text,0x263238,0.149,0.1961,0.2196,1
+secondary_text,0x607080,0.3765,0.4392,0.502,1
+border,0xd7e1ea,0.8431,0.8824,0.9176,1
+background,0xf5f8fb,0.9608,0.9725,0.9843,1
+white,0xffffff,1.0,1.0,1.0,1

@@ -1,0 +1,3 @@
+﻿Categorie,Image,Nombre_controles,Controles_reussis,Controles_echoues,Taux_reussite_pct,Reponse_acceptee,Secours_utilise,Origine_texte,Temps_generation_s
+Conforme,067.png,12,10,2,83.33,False,True,Moteur déterministe,33.27868274600041
+Défectueux,015.png,12,8,4,66.67,False,True,Moteur déterministe,24.012210491999213

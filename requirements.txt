@@ -1,0 +1,13 @@
+# GenAI Quality Lab - Application principale
+torch==2.14.1
+torchvision==0.29.1
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+joblib==1.6.0
+Pillow==13.0.0
+matplotlib==3.10.0
+psutil==5.9.5
+reportlab==5.2.0
+PyMuPDF==2.3
+gradio==6.33.1

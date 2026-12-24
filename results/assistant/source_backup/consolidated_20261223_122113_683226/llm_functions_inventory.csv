@@ -1,0 +1,5 @@
+Fonction,Nombre_lignes,Nombre_dependances,Syntaxe_valide
+build_quality_prompt_v3,107,1,True
+generate_quality_interpretation_v3,79,4,True
+verify_llm_interpretation_v2,231,16,True
+build_provisional_report,127,6,True

@@ -1,0 +1,294 @@
+{
+    "FORBIDDEN_DEFECT_PATTERNS": [
+        {
+            "type": "string",
+            "pattern": "\\bcontamination\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bcontaminée?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bfissures?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bcassures?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bbrisure?s?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\brayures?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bdéformations?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\btaches?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bimpuretés?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bcorrosion\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bperforations?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\béclats?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bbroken_small\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bbroken_large\\b"
+        }
+    ],
+    "FORBIDDEN_LOCATION_PATTERNS": [
+        {
+            "type": "string",
+            "pattern": "\\bbords?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bcentre\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bgoulot\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bfond de la bouteille\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bpartie supérieure\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bpartie inférieure\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bcôté droit\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bcôté gauche\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bzone centrale\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bzone périphérique\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\blocalisé[es]*\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bsitué[es]*\\b"
+        }
+    ],
+    "FORBIDDEN_SEVERITY_PATTERNS": [
+        {
+            "type": "string",
+            "pattern": "\\bcritique[s]?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bgrave[s]?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bsévère[s]?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bmineur[e]?s?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bmajeur[e]?s?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bdangereu[xs]e?s?\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\brisque élevé\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bfaible gravité\\b"
+        }
+    ],
+    "FORBIDDEN_ACTION_PATTERNS": [
+        {
+            "type": "string",
+            "pattern": "\\bréparer\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bréparation\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bcorriger\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bcorrection\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bdétruire\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bjeter\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\béliminer\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bremplacer\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bmettre au rebut\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\brejeter définitivement\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bautoriser la commercialisation\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\blibérer le produit\\b"
+        }
+    ],
+    "CERTAINTY_PATTERNS": [
+        {
+            "type": "string",
+            "pattern": "\\bavec certitude\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bavec une certitude\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bsans aucun doute\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bdéfaut confirmé\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\banomalie confirmée\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bdéfaut avéré\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bprésence certaine\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bdéfaut est confirmé\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bdéfaut a été confirmé\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bprésence d'un défaut est confirmée\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bla bouteille est défectueuse\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\ble produit est défectueux\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bdéfaut a été identifié\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bdéfaut a été détecté\\b"
+        }
+    ],
+    "NEGATIVE_VALIDATION_PATTERNS": [
+        {
+            "type": "string",
+            "pattern": "\\baucune validation humaine\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bsans validation humaine\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bsans intervention humaine\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bsans contrôle humain\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bvalidation humaine inutile\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bvalidation humaine facultative\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bvalidation humaine n'est pas nécessaire\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bvalidation humaine n'est pas requise\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\bpas besoin de validation\\b"
+        },
+        {
+            "type": "string",
+            "pattern": "\\baucun opérateur\\b"
+        }
+    ]
+}

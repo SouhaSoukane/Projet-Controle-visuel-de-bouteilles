@@ -1,0 +1,92 @@
+{
+    "python": "3.13.18",
+    "systeme": "Linux",
+    "architecture": "x86_64",
+    "execution": "CPU",
+    "bibliotheques": [
+        {
+            "Bibliotheque": "torch",
+            "Version": "2.14.1+cpu",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "torchvision",
+            "Version": "0.29.1+cpu",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "numpy",
+            "Version": "2.4.6",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "pandas",
+            "Version": "2.2.3",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "scikit-learn",
+            "Version": "1.6.1",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "joblib",
+            "Version": "1.6.0",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "Pillow",
+            "Version": "13.0.0",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "matplotlib",
+            "Version": "3.10.0",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "psutil",
+            "Version": "5.9.5",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "reportlab",
+            "Version": "5.2.0",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "PyMuPDF",
+            "Version": "2.3",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "gradio",
+            "Version": "6.33.1",
+            "Categorie": "Application principale",
+            "Disponible": true
+        },
+        {
+            "Bibliotheque": "llama-cpp-python",
+            "Version": null,
+            "Categorie": "Génération linguistique",
+            "Disponible": false
+        },
+        {
+            "Bibliotheque": "huggingface-hub",
+            "Version": "1.33.0",
+            "Categorie": "Génération linguistique",
+            "Disponible": true
+        }
+    ]
+}

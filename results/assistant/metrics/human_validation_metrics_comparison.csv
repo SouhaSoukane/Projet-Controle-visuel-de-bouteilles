@@ -1,0 +1,3 @@
+﻿Scenario,Nombre_images,Vrais_positifs,Vrais_negatifs,Faux_positifs,Faux_negatifs,Nombre_erreurs,Accuracy,Precision,Recall,Specificite,F1_score
+Détecteur automatique,42,27,9,1,5,6,0.8571428571428571,0.9642857142857143,0.84375,0.9,0.9
+Correction simulée idéale,42,32,10,0,0,0,1.0,1.0,1.0,1.0,1.0

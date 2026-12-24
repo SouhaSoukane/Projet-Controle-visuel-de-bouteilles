@@ -1,0 +1,4 @@
+Defaut,References_reelles,Images_synthetiques,References_selectionnees,Couverture_pct,Reference_frequente,Nombre_selections_max,Frequence_max_pct
+broken_small,11,90,1,9.090909090909092,013.png,90,100.0
+broken_large,10,90,1,10.0,000.png,90,100.0
+contamination,10,90,2,20.0,000.png,64,71.11111111111111

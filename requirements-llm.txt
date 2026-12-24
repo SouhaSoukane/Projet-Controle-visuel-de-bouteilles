@@ -1,0 +1,4 @@
+# Dépendances facultatives du mode génératif
+--no-binary=llama-cpp-python
+huggingface-hub==1.33.0
+llama-cpp-python==0.3.18

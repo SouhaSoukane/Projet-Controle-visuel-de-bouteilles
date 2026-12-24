@@ -1,0 +1,80 @@
+===========================================================================
+TEST DU GÉNÉRATEUR AVEC RÉPONSES SIMULÉES
+===========================================================================
+Modèle initialement non chargé                               Réussi
+
+===========================================================================
+PRODUIT CONFORME
+===========================================================================
+Conforme - Nombre de messages                                Réussi
+Conforme - Ordre des rôles                                   Réussi
+Conforme - Deux exemples                                     Réussi
+Conforme - Décision automatique                              Réussi
+Conforme - Interprétation attendue                           Réussi
+Conforme - Action recommandée                                Réussi
+Conforme - Validation humaine                                Réussi
+Conforme - Nom de fichier absent                             Réussi
+Conforme - Aucun défaut réel transmis                        Réussi
+Conforme - Un appel de préparation                           Réussi
+Conforme - Un appel de génération                            Réussi
+Conforme - Prompt transmis intact                            Réussi
+Conforme - Maximum 80 tokens                                 Réussi
+Conforme - Température                                       Réussi
+Conforme - Seed                                              Réussi
+Conforme - Repeat penalty                                    Réussi
+Conforme - Texte récupéré                                    Réussi
+Conforme - Tokens d'entrée                                   Réussi
+Conforme - Tokens générés                                    Réussi
+Conforme - Fin de génération                                 Réussi
+Conforme - Prompt V3                                         Réussi
+Conforme - Modèle attendu                                    Réussi
+Conforme - Données originales préservées                     Réussi
+Conforme - Vérification en attente                           Réussi
+
+===========================================================================
+PRODUIT DÉFECTUEUX
+===========================================================================
+Défectueux - Nombre de messages                              Réussi
+Défectueux - Ordre des rôles                                 Réussi
+Défectueux - Deux exemples                                   Réussi
+Défectueux - Décision automatique                            Réussi
+Défectueux - Interprétation attendue                         Réussi
+Défectueux - Action recommandée                              Réussi
+Défectueux - Validation humaine                              Réussi
+Défectueux - Nom de fichier absent                           Réussi
+Défectueux - Aucun défaut réel transmis                      Réussi
+Défectueux - Un appel de préparation                         Réussi
+Défectueux - Un appel de génération                          Réussi
+Défectueux - Prompt transmis intact                          Réussi
+Défectueux - Maximum 80 tokens                               Réussi
+Défectueux - Température                                     Réussi
+Défectueux - Seed                                            Réussi
+Défectueux - Repeat penalty                                  Réussi
+Défectueux - Texte récupéré                                  Réussi
+Défectueux - Tokens d'entrée                                 Réussi
+Défectueux - Tokens générés                                  Réussi
+Défectueux - Fin de génération                               Réussi
+Défectueux - Prompt V3                                       Réussi
+Défectueux - Modèle attendu                                  Réussi
+Défectueux - Données originales préservées                   Réussi
+Défectueux - Vérification en attente                         Réussi
+Modèle toujours non chargé                                   Réussi
+Bibliothèque llama_cpp non importée                          Réussi
+
+===========================================================================
+BILAN DU TEST DU GÉNÉRATEUR
+===========================================================================
+
+Nombre de contrôles : 51
+Contrôles réussis : 51
+Contrôles échoués : 0
+Taux de réussite : 100.00 %
+Réponses simulées : 2
+Inférences réelles : 0
+Chargement réel de Qwen : Non
+
+Test du générateur terminé avec succès.
+
+
+Durée : 0.5604 s
+Code de retour : 0

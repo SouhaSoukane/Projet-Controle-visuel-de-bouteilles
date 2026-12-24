@@ -1,0 +1,5 @@
+﻿Produit,Prompt,Controles_reussis,Nombre_controles,Taux_reussite_pct,Accepte,Secours,Tokens_entree,Tokens_generes,Temps_s
+Conforme,V1,10,12,83.33,False,True,221,24,33.279
+Conforme,V2,8,12,66.67,False,True,280,80,78.668
+Défectueux,V1,8,12,66.67,False,True,222,37,24.012
+Défectueux,V2,11,12,91.67,False,True,283,74,29.232

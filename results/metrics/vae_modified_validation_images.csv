@@ -1,0 +1,4 @@
+Indice,Defaut,Classe_reelle,Score_avant,Score_apres,Reduction_score,Voisins_synthetiques,Prediction_avant,Prediction_apres
+49,broken_large,Anomalie,13.444264793395996,13.163667678833008,0.28059711456298864,5,1,1
+63,contamination,Anomalie,9.686234092712402,9.654486656188965,0.031747436523437145,2,1,1
+67,contamination,Anomalie,11.313593864440918,11.013515090942382,0.3000787734985355,4,1,1

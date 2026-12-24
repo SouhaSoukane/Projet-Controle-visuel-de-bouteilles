@@ -1,0 +1,70 @@
+{
+    "version_configuration": "1.0",
+    "projet": "GenAI Quality Lab",
+    "produit": "Bouteille",
+    "detecteur": {
+        "modele": "ResNet18_kNN_Bottle",
+        "nombre_voisins": 5,
+        "seuil_decision": 5.1258111000061035,
+        "distance": "euclidean",
+        "nombre_references": 167,
+        "dimension_caracteristiques": 512,
+        "resolution_entree": [
+            224,
+            224
+        ],
+        "device": "cpu"
+    },
+    "pretraitement": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ],
+        "interpolation": "bilinear",
+        "antialias": true
+    },
+    "llm": {
+        "modele": "Qwen2.5-1.5B-Instruct",
+        "fichier": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "quantification": "Q4_K_M",
+        "version_prompt": "V3",
+        "n_ctx": 4096,
+        "n_threads": 2,
+        "n_batch": 256,
+        "n_gpu_layers": 0,
+        "max_tokens": 80,
+        "temperature": 0.0,
+        "repeat_penalty": 1.1,
+        "seed": 42,
+        "chat_format": "chatml",
+        "chargement_automatique": false
+    },
+    "verification": {
+        "version": "2.0",
+        "nombre_controles": 16,
+        "mecanisme_secours": true,
+        "nombre_expressions": 70
+    },
+    "validation_humaine": {
+        "obligatoire": true,
+        "decisions_autorisees": [
+            "Conforme",
+            "Défectueux"
+        ],
+        "justification_correction": true,
+        "conservation_decision_initiale": true
+    },
+    "application": {
+        "mode_par_defaut": "rapide",
+        "modes_disponibles": [
+            "rapide",
+            "generatif"
+        ]
+    }
+}

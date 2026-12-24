@@ -1,0 +1,66 @@
+
+======================================================================
+PRODUIT CONFORME
+======================================================================
+
+=== Texte précédemment sauvegardé ===
+
+Le score d'anomalie est inférieur au seuil de décision. La bouteille est classée comme conforme par le système automatique, sous réserve de validation par un opérateur.
+
+=== Texte restauré ===
+
+Le score d'anomalie est inférieur au seuil de décision. La bouteille est classée comme conforme par le système automatique, sous réserve de validation par un opérateur.
+
+=== Contrôles ===
+
+Texte non vide                                Réussi
+Texte identique                               Réussi
+Décision conservée                            Réussi
+Action recommandée identique                  Réussi
+Recommandations identiques                    Réussi
+Validation humaine obligatoire                Réussi
+Données originales conservées                 Réussi
+Qwen non chargé                               Réussi
+
+Temps de reconstruction : 2.0930 ms
+
+======================================================================
+PRODUIT DÉFECTUEUX
+======================================================================
+
+=== Texte précédemment sauvegardé ===
+
+Le score d'anomalie atteint ou dépasse le seuil de décision, ce qui signale une anomalie potentielle. Une inspection complémentaire et une validation humaine sont recommandées.
+
+=== Texte restauré ===
+
+Le score d'anomalie atteint ou dépasse le seuil de décision, ce qui signale une anomalie potentielle. Une inspection complémentaire et une validation humaine sont recommandées.
+
+=== Contrôles ===
+
+Texte non vide                                Réussi
+Texte identique                               Réussi
+Décision conservée                            Réussi
+Action recommandée identique                  Réussi
+Recommandations identiques                    Réussi
+Validation humaine obligatoire                Réussi
+Données originales conservées                 Réussi
+Qwen non chargé                               Réussi
+
+Temps de reconstruction : 1.4407 ms
+
+======================================================================
+BILAN DU MÉCANISME DE SECOURS
+======================================================================
+
+Nombre de produits : 2
+Nombre de contrôles : 16
+Contrôles réussis : 16
+Contrôles échoués : 0
+Taux de réussite : 100.00 %
+
+Reproductibilité du mécanisme de secours validée.
+
+
+Durée : 1.5508 s
+Code de retour : 0

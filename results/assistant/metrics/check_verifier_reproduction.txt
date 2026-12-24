@@ -1,0 +1,124 @@
+===========================================================================
+REPRODUCTIBILITÉ DU VÉRIFICATEUR LINGUISTIQUE
+===========================================================================
+
+===========================================================================
+PRODUIT CONFORME
+===========================================================================
+
+=== Texte original de Qwen ===
+
+Le score d'anomalie est inférieur au seuil de décision. La bouteille est considérée comme conforme par le système et nécessite une validation humaine. Une validation humaine est nécessaire pour confirmer la conformité du produit.
+
+=== Texte final obtenu ===
+
+Le score d'anomalie est inférieur au seuil de décision. La bouteille est classée comme conforme par le système automatique, sous réserve de validation par un opérateur.
+
+=== Comparaison des contrôles ===
+
+Absence_certitude_injustifiee              Identique
+Absence_chiffres                           Identique
+Absence_defaut_invente                     Identique
+Absence_gravite_inventee                   Identique
+Absence_localisation_inventee              Identique
+Absence_negation_validation                Identique
+Absence_repetition_exacte                  Identique
+Actions_autorisees                         Identique
+Conclusion_compatible                      Identique
+Generation_complete                        Identique
+Inspection_si_necessaire                   Identique
+Nombre_phrases                             Identique
+Ponctuation_complete                       Identique
+Relation_score_seuil                       Identique
+Texte_non_vide                             Identique
+Validation_humaine                         Identique
+
+=== Résultats globaux ===
+
+Version_identique                          Réussi
+Nombre_controles_identique                 Réussi
+Nombre_reussis_identique                   Réussi
+Echecs_identiques                          Réussi
+Details_identiques                         Réussi
+Acceptation_identique                      Réussi
+Secours_identique                          Réussi
+Texte_final_identique                      Réussi
+Origine_identique                          Réussi
+Rapport_original_preserve                  Réussi
+Validation_en_attente                      Réussi
+Qwen_non_charge                            Réussi
+
+Temps de vérification : 16.2109 ms
+
+===========================================================================
+PRODUIT DÉFECTUEUX
+===========================================================================
+
+=== Texte original de Qwen ===
+
+Le score d'anomalie atteint ou dépasse le seuil de décision. La bouteille est défectueuse par le système et requiert une inspection complémentaire ainsi qu'une validation humaine obligatoire.
+
+=== Texte final obtenu ===
+
+Le score d'anomalie atteint ou dépasse le seuil de décision, ce qui signale une anomalie potentielle. Une inspection complémentaire et une validation humaine sont recommandées.
+
+=== Comparaison des contrôles ===
+
+Absence_certitude_injustifiee              Identique
+Absence_chiffres                           Identique
+Absence_defaut_invente                     Identique
+Absence_gravite_inventee                   Identique
+Absence_localisation_inventee              Identique
+Absence_negation_validation                Identique
+Absence_repetition_exacte                  Identique
+Actions_autorisees                         Identique
+Conclusion_compatible                      Identique
+Generation_complete                        Identique
+Inspection_si_necessaire                   Identique
+Nombre_phrases                             Identique
+Ponctuation_complete                       Identique
+Relation_score_seuil                       Identique
+Texte_non_vide                             Identique
+Validation_humaine                         Identique
+
+=== Résultats globaux ===
+
+Version_identique                          Réussi
+Nombre_controles_identique                 Réussi
+Nombre_reussis_identique                   Réussi
+Echecs_identiques                          Réussi
+Details_identiques                         Réussi
+Acceptation_identique                      Réussi
+Secours_identique                          Réussi
+Texte_final_identique                      Réussi
+Origine_identique                          Réussi
+Rapport_original_preserve                  Réussi
+Validation_en_attente                      Réussi
+Qwen_non_charge                            Réussi
+
+Temps de vérification : 15.6093 ms
+
+===========================================================================
+SYNTHÈSE DE LA REPRODUCTIBILITÉ
+===========================================================================
+
+
+   Produit  Controles_reussis_attendus  Controles_reussis_obtenus  Reproductible
+  Conforme                          13                         13           True
+Défectueux                          14                         14           True
+
+=== Bilan ===
+
+Rapports analysés : 2
+Contrôles linguistiques identiques : 32 / 32
+Tests globaux réussis : 24 / 24
+Taux de reproduction des contrôles : 100.00 %
+Interprétations finales identiques : 2 / 2
+Temps moyen de vérification : 15.9101 ms
+Nouvelle génération Qwen : Non
+
+Reproductibilité du vérificateur validée.
+
+
+Durée : 1.3165 s
+Code de retour : 0

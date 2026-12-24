@@ -1,0 +1,44 @@
+======================================================================
+TEST DU CHARGEMENT DIFFÉRÉ DE QWEN
+======================================================================
+{
+    "modele": "Qwen2.5-1.5B-Instruct",
+    "quantification": "Q4_K_M",
+    "charge": false,
+    "fichier_disponible": true,
+    "device": "cpu",
+    "threads": 2,
+    "contexte": 4096,
+    "temps_chargement_s": null
+}
+
+=== Contrôles ===
+
+Module importé                                       Réussi
+Modèle disponible sur disque                         Réussi
+Qwen non chargé                                      Réussi
+Bibliothèque llama_cpp non importée                  Réussi
+Modèle attendu                                       Réussi
+Quantification Q4_K_M                                Réussi
+Exécution CPU                                        Réussi
+Deux threads                                         Réussi
+Contexte de 4096 tokens                              Réussi
+Aucun temps de chargement enregistré                 Réussi
+Interface de génération disponible                   Réussi
+
+=== Bilan ===
+
+Nombre de contrôles : 11
+Contrôles réussis : 11
+Contrôles échoués : 0
+Taux de réussite : 100.00 %
+
+Temps d'importation : 0.063550 s
+Variation RAM : 0.8398 Mio
+Nouvelle génération réalisée : Non
+
+Chargement différé validé.
+
+
+Durée : 0.2573 s
+Code de retour : 0

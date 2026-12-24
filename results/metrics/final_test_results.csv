@@ -1,0 +1,4 @@
+scenario,roc_auc,average_precision,f1_score
+real_only,0.978125,0.9926756715773593,0.9
+real_plus_vae,0.978125,0.9926756715773593,0.9
+real_plus_diffusion,0.978125,0.9926756715773593,0.9

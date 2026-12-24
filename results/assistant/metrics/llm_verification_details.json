@@ -1,0 +1,60 @@
+{
+    "Conforme": {
+        "texte_original": "Le produit bouteille industrielle est conforme. L'action recommandée est la validation par un opérateur.",
+        "texte_final": "Le score d'anomalie est inférieur au seuil de décision. La bouteille est classée comme conforme par le système automatique, sous réserve de validation par un opérateur.",
+        "texte_llm_accepte": false,
+        "mecanisme_secours_utilise": true,
+        "nombre_controles": 12,
+        "controles_reussis": 10,
+        "controles_echoues": [
+            "Relation_score_seuil",
+            "Formulation_autorisee"
+        ],
+        "details_controles": {
+            "Texte_non_vide": true,
+            "Generation_complete": true,
+            "Absence_chiffres": true,
+            "Absence_defaut_invente": true,
+            "Absence_localisation_inventee": true,
+            "Absence_gravite_inventee": true,
+            "Actions_autorisees": true,
+            "Decision_coherente": true,
+            "Relation_score_seuil": false,
+            "Recommandation_attendue": true,
+            "Validation_humaine": true,
+            "Formulation_autorisee": false
+        },
+        "origine_texte_final": "Moteur déterministe",
+        "validation_humaine": "En attente"
+    },
+    "Défectueux": {
+        "texte_original": "L'inspection a identifié un défaut dans la bouteille industrielle. L'action recommandée est une inspection complémentaire pour confirmer ou corriger le problème.",
+        "texte_final": "Le score d'anomalie atteint ou dépasse le seuil de décision, ce qui signale une anomalie potentielle. Une inspection complémentaire et une validation humaine sont recommandées.",
+        "texte_llm_accepte": false,
+        "mecanisme_secours_utilise": true,
+        "nombre_controles": 12,
+        "controles_reussis": 8,
+        "controles_echoues": [
+            "Actions_autorisees",
+            "Relation_score_seuil",
+            "Validation_humaine",
+            "Formulation_autorisee"
+        ],
+        "details_controles": {
+            "Texte_non_vide": true,
+            "Generation_complete": true,
+            "Absence_chiffres": true,
+            "Absence_defaut_invente": true,
+            "Absence_localisation_inventee": true,
+            "Absence_gravite_inventee": true,
+            "Actions_autorisees": false,
+            "Decision_coherente": true,
+            "Relation_score_seuil": false,
+            "Recommandation_attendue": true,
+            "Validation_humaine": false,
+            "Formulation_autorisee": false
+        },
+        "origine_texte_final": "Moteur déterministe",
+        "validation_humaine": "En attente"
+    }
+}

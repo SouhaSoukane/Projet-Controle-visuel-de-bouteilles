@@ -1,0 +1,5 @@
+﻿Verificateur,Jeu,Exactitude,Precision,Rappel,Specificite,F1_score,Faux_positifs,Faux_negatifs
+Initial,Développement,80.0,100.0,33.33333333333333,100.0,50.0,0,4
+Initial,Nouveaux scénarios,60.0,0.0,0.0,100.0,0.0,0,8
+Amélioré,Développement,100.0,100.0,100.0,100.0,100.0,0,0
+Amélioré,Nouveaux scénarios,80.0,100.0,50.0,100.0,66.66666666666666,0,4
