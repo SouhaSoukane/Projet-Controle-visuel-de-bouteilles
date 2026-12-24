@@ -1,0 +1,14 @@
+{
+    "modele": "Qwen2.5-1.5B-Instruct",
+    "quantification": "Q4_K_M",
+    "device": "CPU",
+    "version_prompt": "V2",
+    "texte_genere": "Produit : bouteille industrielle.\n\nDécision automatique :\nDéfectueux\n\nJustification mesurée :\nLe score d'anomalie est supérieur au seuil de décision.\n\nConclusion du système :\nLe système détection identifie une anomalie potentielle.\n\nAction recommandée :\nInspection complémentaire\n\nValidation humaine : obligatoire.",
+    "tokens_entree": 283,
+    "tokens_generes": 74,
+    "temps_generation_s": 29.232420262999767,
+    "tokens_par_seconde": 2.5314359650768883,
+    "fin_generation": "stop",
+    "ram_processus_gio": 2.5232009887695312,
+    "statut_verification": "En attente"
+}

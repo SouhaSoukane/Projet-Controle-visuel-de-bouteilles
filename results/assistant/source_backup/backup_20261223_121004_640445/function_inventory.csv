@@ -1,0 +1,41 @@
+Fonction,Signature,Source_disponible,Nombre_lignes
+add_validation_test,"(test_id, description, category, report, operator, decision, comment, expected, simulation=True, expected_error=None)",True,35
+apply_quality_rules,(report_data),True,256
+archive_simulated_report,(report),True,174
+build_error_simulation_report,(row),True,109
+build_provisional_report,"(report_data, generation)",True,127
+compute_file_sha256,(file_path),True,14
+compute_validation_metrics,"(y_true, y_pred, scenario)",True,62
+contains_pattern,"(text, patterns)",True,7
+convert_json_value,(value),True,20
+detect_repetition,(sentences),True,11
+draw_anomaly_indicator,"(c, score, threshold, x, y, width)",True,164
+draw_correction_pdf_page,"(c, report)",True,644
+draw_pdf_footer,"(c, report, page, total_pages)",True,49
+draw_pdf_header,"(c, report, subtitle)",True,67
+draw_pdf_metric,"(ax, values, title, ylabel, suffix, decimals=2)",True,61
+draw_quality_page_one,"(c, report, image_path)",True,399
+draw_quality_page_two,"(c, report)",True,536
+generate_complete_quality_pdf,"(report, image_path)",True,209
+generate_correction_pdf,(report),True,212
+generate_fallback_interpretation,(report_data),True,32
+get_detection_image_path,(row),True,28
+matches_allowed_pattern,"(text, patterns)",True,6
+normalize_detection_results,(df),True,14
+normalize_pdf_text,(text),True,11
+normalize_quality_text,(text),True,11
+normalize_verifier_text,(text),True,13
+pdf_box,"(c, x, y, width, height, background='white', border='border', radius=8)",True,26
+pdf_paragraph,"(c, text, x, y, width, size=10, leading=15, color='text', font='QC-Regular', max_height=None)",True,57
+pdf_section_title,"(c, title, y)",True,23
+pdf_text,"(c, text, x, y, size=10, font='QC-Regular', color='text', align='left')",True,32
+preview_quality_pdf,"(pdf_path, category, zoom=1.5)",True,76
+remove_final_punctuation,(sentence),True,7
+save_provisional_report,(report),True,68
+split_quality_sentences,(text),True,12
+validate_quality_report,"(report, operator_id, final_decision, comment='', simulation=False)",True,210
+verify_conclusion_sentence,"(sentence, prediction)",True,85
+verify_llm_interpretation,"(report_data, generation)",True,287
+verify_llm_interpretation_v2,"(report_data, generation)",True,231
+verify_saved_quality_pdf,"(pdf_path, report, report_type)",True,307
+verify_score_sentence,"(sentence, score, threshold)",True,61

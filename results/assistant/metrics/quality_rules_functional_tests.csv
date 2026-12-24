@@ -1,0 +1,11 @@
+Test_ID,Test,Acceptation_attendue,Acceptation_obtenue,Original_preserve,Erreur_inattendue,Test_reussi,Temps_ms,Message
+1,Rapport conforme valide,True,True,True,False,True,7.485866000934038,Rapport accepté
+2,Rapport défectueux valide,True,True,True,False,True,0.6368190006469376,Rapport accepté
+3,Score modifié,False,False,True,False,True,0.23818599947844632,Écart au seuil incohérent.
+4,Prédiction inversée,False,False,True,False,True,0.5421560017566662,Prédiction incompatible avec le seuil.
+5,Seuil incorrect,False,False,True,False,True,0.39546300104120746,Le seuil ne correspond pas au détecteur.
+6,Voisin manquant,False,False,True,False,True,0.2534570012358017,Nombre de références incorrect.
+7,Distance négative,False,False,True,False,True,0.25184500191244297,Une distance négative a été détectée.
+8,Écart au seuil incorrect,False,False,True,False,True,0.19317400074214675,Écart au seuil incohérent.
+9,Score non numérique,False,False,True,False,True,0.14612799714086577,could not convert string to float: 'invalide'
+10,Décision textuelle incorrecte,False,False,True,False,True,8.753027999773622,Décision automatique incohérente.

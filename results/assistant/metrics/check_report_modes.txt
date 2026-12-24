@@ -1,0 +1,23 @@
+
+=== Résultats par mode ===
+
+                      count  sum   mean
+Produit    Mode                        
+Conforme   generatif     15   15  100.0
+           rapide        15   15  100.0
+Défectueux generatif     15   15  100.0
+           rapide        15   15  100.0
+
+=== Bilan ===
+
+Contrôles : 60
+Réussis : 60
+Échoués : 0
+Taux de réussite : 100.00 %
+Inférences réelles : 0
+
+Validation des deux modes terminée.
+
+
+Durée : 2.8874 s
+Code de retour : 0

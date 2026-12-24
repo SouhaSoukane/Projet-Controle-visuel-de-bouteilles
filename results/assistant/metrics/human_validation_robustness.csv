@@ -1,0 +1,17 @@
+﻿Test_ID,Description,Categorie,Attendu,Obtenu,Test_reussi,Original_preserve,Temps_ms,Message
+1,Confirmation du produit conforme,Confirmation,Accepté,Accepté,True,True,0.33775700103433337,Validation effectuée
+2,Confirmation du produit défectueux,Confirmation,Accepté,Accepté,True,True,0.2901679999922635,Validation effectuée
+3,Correction d'un faux négatif,Correction,Accepté,Accepté,True,True,0.10282100083713885,Validation effectuée
+4,Correction d'un faux positif,Correction,Accepté,Accepté,True,True,0.11584700041566975,Validation effectuée
+5,Identifiant vide,Identifiant,Rejeté,Rejeté,True,True,0.30341399906319566,L'identifiant de l'opérateur est obligatoire.
+6,Identifiant composé d'espaces,Identifiant,Rejeté,Rejeté,True,True,0.21965399901091587,L'identifiant de l'opérateur est obligatoire.
+7,Identifiant numérique,Identifiant,Rejeté,Rejeté,True,True,0.2150450000044657,Identifiant opérateur invalide.
+8,Décision inconnue,Décision,Rejeté,Rejeté,True,True,0.1989209995372221,La décision doit être Conforme ou Défectueux.
+9,Décision vide,Décision,Rejeté,Rejeté,True,True,0.19549399985407945,La décision doit être Conforme ou Défectueux.
+10,Correction sans justification,Justification,Rejeté,Rejeté,True,True,0.06359699909808114,Une correction doit être justifiée par un commentaire.
+11,Justification composée d'espaces,Justification,Rejeté,Rejeté,True,True,0.06186300015542656,Une correction doit être justifiée par un commentaire.
+12,Commentaire numérique,Justification,Rejeté,Rejeté,True,True,0.19767599951592274,Le commentaire doit être une chaîne de caractères.
+13,Double validation d'un rapport traité,Intégrité,Rejeté,Rejeté,True,True,0.20707099974970333,Ce rapport a déjà été traité.
+14,Statut du rapport incorrect,Intégrité,Rejeté,Rejeté,True,True,0.18347299919696525,Le rapport doit être provisoire.
+15,Décision automatique invalide,Intégrité,Rejeté,Rejeté,True,True,0.2199949994974304,Décision automatique invalide.
+16,Mode simulation incorrect,Paramètre,Rejeté,Rejeté,True,True,0.21408100110420492,Le mode simulation doit être un booléen.

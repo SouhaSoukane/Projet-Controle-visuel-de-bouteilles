@@ -1,0 +1,66 @@
+======================================================================
+TEST INDÉPENDANT DU MODULE CONFIG
+======================================================================
+
+=== Configuration générale ===
+
+Répertoire du projet                                 Réussi
+Nombre de voisins                                    Réussi
+Seuil du détecteur                                   Réussi
+Exécution sur CPU                                    Réussi
+Prompt V3                                            Réussi
+Mode rapide par défaut                               Réussi
+Validation humaine obligatoire                       Réussi
+Décisions autorisées                                 Réussi
+
+=== Contraintes métier ===
+
+Expressions defects                                  Réussi
+Expressions locations                                Réussi
+Expressions severity                                 Réussi
+Expressions actions                                  Réussi
+Expressions certainty                                Réussi
+Expressions validation                               Réussi
+Nombre total d'expressions                           Réussi
+
+=== Configuration graphique ===
+
+Nombre de couleurs                                   Réussi
+Nombre de polices                                    Réussi
+Largeur A4                                           Réussi
+Hauteur A4                                           Réussi
+Marges du rapport                                    Réussi
+Largeur utile                                        Réussi
+
+=== Ressources des modèles ===
+
+resnet18_weights                                     Réussi
+resnet18_extractor                                   Réussi
+knn_detector                                         Réussi
+reference_features                                   Réussi
+reference_paths                                      Réussi
+detector_config                                      Réussi
+qwen_model                                           Réussi
+Répertoire des images de référence                   Réussi
+
+=== Répertoires de sortie ===
+
+Création des répertoires                             Réussi
+Qwen non chargé automatiquement                      Réussi
+
+======================================================================
+BILAN DU TEST INDÉPENDANT
+======================================================================
+
+Nombre de contrôles : 31
+Contrôles réussis : 31
+Contrôles échoués : 0
+Taux de réussite : 100.00 %
+Expressions restaurées : 70
+Répertoires de sortie : 13
+
+Module de configuration opérationnel.
+
+
+Durée : 1.5122 s
+Code de retour : 0

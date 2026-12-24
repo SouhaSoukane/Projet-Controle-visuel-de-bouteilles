@@ -1,0 +1,3 @@
+﻿Image,Decision_automatique,Decision_finale_simulee,Intervention,Operateur,Decision_modifiee,Version,Simulation
+067.png,Conforme,Conforme,Confirmation,OP_TEST_001,False,2,True
+015.png,Défectueux,Défectueux,Confirmation,OP_TEST_001,False,2,True

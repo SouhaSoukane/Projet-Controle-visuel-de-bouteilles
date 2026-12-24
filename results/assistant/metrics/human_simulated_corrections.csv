@@ -1,0 +1,7 @@
+﻿Indice,Rapport_ID,Image,Defaut_reel,Type_erreur,Score_anomalie,Seuil,Ecart_au_seuil,Decision_automatique,Decision_finale_simulee,Decision_reference,Intervention,Operateur,Decision_modifiee,Version,Nombre_evenements,Correction_reussie,Simulation
+12,QC-SIM-620C5D7E1D0549B5B1FBF3D34D06EB9C,007.png,broken_small,Faux négatif,4.286731910705567,5.1258111000061035,-0.8390791893005369,Conforme,Défectueux,Défectueux,Correction,OP_TEST_002,True,2,1,True,True
+16,QC-SIM-6E2892C7A5384B16812E9D3541FEF081,014.png,broken_small,Faux négatif,4.724376392364502,5.1258111000061035,-0.4014347076416014,Conforme,Défectueux,Défectueux,Correction,OP_TEST_002,True,2,1,True,True
+17,QC-SIM-F3E7B974553B45249CA09B9C2F6EA9C3,016.png,broken_small,Faux négatif,4.727078628540039,5.1258111000061035,-0.3987324714660643,Conforme,Défectueux,Défectueux,Correction,OP_TEST_002,True,2,1,True,True
+22,QC-SIM-5162CE4BF4A64C6AA99F4CC4EA3ED62C,004.png,contamination,Faux négatif,4.890626335144043,5.1258111000061035,-0.2351847648620602,Conforme,Défectueux,Défectueux,Correction,OP_TEST_002,True,2,1,True,True
+30,QC-SIM-E87C4AF71C93425F9D64B5FD3E8F87AD,019.png,contamination,Faux négatif,4.414480304718017,5.1258111000061035,-0.7113307952880863,Conforme,Défectueux,Défectueux,Correction,OP_TEST_002,True,2,1,True,True
+34,QC-SIM-F7D792B21CE04623AD358BE6CDF4C6C0,006.png,good,Faux positif,5.598409652709961,5.1258111000061035,0.4725985527038574,Défectueux,Conforme,Conforme,Correction,OP_TEST_002,True,2,1,True,True

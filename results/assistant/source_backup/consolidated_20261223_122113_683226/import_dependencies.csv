@@ -1,0 +1,30 @@
+Dependance,Categorie,Type,Utilisations
+datetime,Classe importée,type,10
+re,Bibliothèque,module,10
+timezone,Classe importée,type,10
+Path,Classe importée,type,8
+np,Bibliothèque,module,6
+deepcopy,Objet appelable,function,5
+time,Bibliothèque,module,4
+pymupdf,Bibliothèque,module,4
+io,Bibliothèque,module,3
+ImageReader,Classe importée,type,3
+unicodedata,Bibliothèque,module,3
+canvas,Bibliothèque,module,2
+Image,Bibliothèque,module,2
+json,Bibliothèque,module,2
+psutil,Bibliothèque,module,2
+pd,Bibliothèque,module,2
+os,Bibliothèque,module,2
+uuid4,Objet appelable,function,2
+hashlib,Bibliothèque,module,2
+ParagraphStyle,Classe importée,type,1
+PILImage,Bibliothèque,module,1
+f1_score,Objet appelable,function,1
+escape,Objet appelable,function,1
+accuracy_score,Objet appelable,function,1
+confusion_matrix,Objet appelable,function,1
+Paragraph,Classe importée,type,1
+plt,Bibliothèque,module,1
+precision_score,Objet appelable,function,1
+recall_score,Objet appelable,function,1

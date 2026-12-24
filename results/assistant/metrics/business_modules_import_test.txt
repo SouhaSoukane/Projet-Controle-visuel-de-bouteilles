@@ -1,0 +1,53 @@
+===========================================================================
+TEST INDÉPENDANT DES MODULES MÉTIER
+===========================================================================
+
+=== Moteur de règles ===
+
+apply_quality_rules                                     Réussi
+generate_fallback_interpretation                        Réussi
+
+=== Vérificateur linguistique ===
+
+normalize_verifier_text                                 Réussi
+normalize_quality_text                                  Réussi
+contains_pattern                                        Réussi
+matches_allowed_pattern                                 Réussi
+remove_final_punctuation                                Réussi
+split_quality_sentences                                 Réussi
+detect_repetition                                       Réussi
+verify_score_sentence                                   Réussi
+verify_conclusion_sentence                              Réussi
+verify_llm_interpretation_v2                            Réussi
+
+=== Configuration restaurée ===
+
+Nombre de voisins                                       Réussi
+Seuil de décision                                       Réussi
+70 expressions métier                                   Réussi
+Validation humaine obligatoire                          Réussi
+
+=== Traitement linguistique ===
+
+Normalisation fonctionnelle                             Réussi
+Séparation de deux phrases                              Réussi
+Suppression de la ponctuation finale                    Réussi
+Absence de chargement de Qwen                           Réussi
+
+Texte normalisé :
+le score est inférieur au seuil. une validation humaine est nécessaire.
+
+===========================================================================
+BILAN
+===========================================================================
+
+Nombre de contrôles : 20
+Contrôles réussis : 20
+Contrôles échoués : 0
+Taux de réussite : 100.00 %
+
+Importation indépendante réussie.
+
+
+Durée : 0.9015 s
+Code de retour : 0

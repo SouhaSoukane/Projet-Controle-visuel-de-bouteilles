@@ -1,0 +1,219 @@
+Fonction,Dependance,Categorie,Type,Disponible_ou_source_presente
+add_validation_test,deepcopy,Objet appelable,function,True
+add_validation_test,human_validation_tests,Variable globale,list,True
+analyze_product_image,DEVICE,À identifier,Inconnu,False
+analyze_product_image,Image,Bibliothèque,module,True
+analyze_product_image,Path,Classe importée,type,True
+analyze_product_image,UnidentifiedImageError,À identifier,Inconnu,False
+analyze_product_image,assistant_extractor,À identifier,Inconnu,False
+analyze_product_image,assistant_k,Variable globale,int,True
+analyze_product_image,assistant_knn,À identifier,Inconnu,False
+analyze_product_image,assistant_references,À identifier,Inconnu,False
+analyze_product_image,assistant_threshold,Variable globale,float,True
+analyze_product_image,assistant_transform,À identifier,Inconnu,False
+analyze_product_image,datetime,Classe importée,type,True
+analyze_product_image,detector_config,Variable globale,dict,True
+analyze_product_image,np,Bibliothèque,module,True
+analyze_product_image,time,Bibliothèque,module,True
+analyze_product_image,timezone,Classe importée,type,True
+analyze_product_image,torch,À identifier,Inconnu,False
+apply_quality_rules,assistant_k,Variable globale,int,True
+apply_quality_rules,assistant_threshold,Variable globale,float,True
+apply_quality_rules,deepcopy,Objet appelable,function,True
+apply_quality_rules,np,Bibliothèque,module,True
+archive_simulated_report,PROJECT_ROOT,Variable globale,PosixPath,True
+archive_simulated_report,SIMULATION_CONFIRMATIONS_DIR,Variable globale,PosixPath,True
+archive_simulated_report,SIMULATION_CORRECTIONS_DIR,Variable globale,PosixPath,True
+archive_simulated_report,compute_file_sha256,Fonction du projet,function,True
+archive_simulated_report,convert_json_value,Fonction du projet,function,True
+archive_simulated_report,json,Bibliothèque,module,True
+archive_simulated_report,re,Bibliothèque,module,True
+build_error_simulation_report,datetime,Classe importée,type,True
+build_error_simulation_report,selected_results_file,Variable globale,str,True
+build_error_simulation_report,timezone,Classe importée,type,True
+build_error_simulation_report,uuid4,Objet appelable,function,True
+build_provisional_report,FINAL_PROMPT_VERSION,Variable globale,str,True
+build_provisional_report,apply_quality_rules,Fonction du projet,function,True
+build_provisional_report,datetime,Classe importée,type,True
+build_provisional_report,deepcopy,Objet appelable,function,True
+build_provisional_report,timezone,Classe importée,type,True
+build_provisional_report,verify_llm_interpretation_v2,Fonction du projet,function,True
+build_quality_prompt_v3,apply_quality_rules,Fonction du projet,function,True
+build_quality_report_data,assistant_k,Variable globale,int,True
+build_quality_report_data,assistant_threshold,Variable globale,float,True
+build_quality_report_data,detector_config,Variable globale,dict,True
+build_quality_report_data,np,Bibliothèque,module,True
+build_quality_report_data,uuid,À identifier,Inconnu,False
+compute_file_sha256,hashlib,Bibliothèque,module,True
+compute_validation_metrics,accuracy_score,Objet appelable,function,True
+compute_validation_metrics,confusion_matrix,Objet appelable,function,True
+compute_validation_metrics,f1_score,Objet appelable,function,True
+compute_validation_metrics,np,Bibliothèque,module,True
+compute_validation_metrics,precision_score,Objet appelable,function,True
+compute_validation_metrics,recall_score,Objet appelable,function,True
+contains_pattern,re,Bibliothèque,module,True
+convert_json_value,Path,Classe importée,type,True
+convert_json_value,np,Bibliothèque,module,True
+detect_repetition,remove_final_punctuation,Fonction du projet,function,True
+draw_anomaly_indicator,PDF_COLORS,Variable globale,dict,True
+draw_anomaly_indicator,np,Bibliothèque,module,True
+draw_anomaly_indicator,pdf_text,Fonction du projet,function,True
+draw_correction_pdf_page,ImageReader,Classe importée,type,True
+draw_correction_pdf_page,PAGE_WIDTH,Variable globale,float,True
+draw_correction_pdf_page,PDF_CONTENT_WIDTH,Variable globale,float,True
+draw_correction_pdf_page,PDF_MARGIN,Variable globale,float,True
+draw_correction_pdf_page,PROJECT_ROOT,Variable globale,PosixPath,True
+draw_correction_pdf_page,Path,Classe importée,type,True
+draw_correction_pdf_page,datetime,Classe importée,type,True
+draw_correction_pdf_page,draw_anomaly_indicator,Fonction du projet,function,True
+draw_correction_pdf_page,draw_pdf_footer,Fonction du projet,function,True
+draw_correction_pdf_page,draw_pdf_header,Fonction du projet,function,True
+draw_correction_pdf_page,pdf_box,Fonction du projet,function,True
+draw_correction_pdf_page,pdf_paragraph,Fonction du projet,function,True
+draw_correction_pdf_page,pdf_section_title,Fonction du projet,function,True
+draw_correction_pdf_page,pdf_text,Fonction du projet,function,True
+draw_correction_pdf_page,timezone,Classe importée,type,True
+draw_pdf_footer,PAGE_WIDTH,Variable globale,float,True
+draw_pdf_footer,PDF_COLORS,Variable globale,dict,True
+draw_pdf_footer,PDF_MARGIN,Variable globale,float,True
+draw_pdf_footer,pdf_text,Fonction du projet,function,True
+draw_pdf_header,PAGE_HEIGHT,Variable globale,float,True
+draw_pdf_header,PAGE_WIDTH,Variable globale,float,True
+draw_pdf_header,PDF_COLORS,Variable globale,dict,True
+draw_pdf_header,PDF_MARGIN,Variable globale,float,True
+draw_pdf_header,pdf_text,Fonction du projet,function,True
+draw_pdf_metric,colors_pdf,Variable globale,list,True
+draw_pdf_metric,labels,Variable globale,list,True
+draw_quality_page_one,ImageReader,Classe importée,type,True
+draw_quality_page_one,PAGE_WIDTH,Variable globale,float,True
+draw_quality_page_one,PDF_CONTENT_WIDTH,Variable globale,float,True
+draw_quality_page_one,PDF_MARGIN,Variable globale,float,True
+draw_quality_page_one,Path,Classe importée,type,True
+draw_quality_page_one,datetime,Classe importée,type,True
+draw_quality_page_one,draw_anomaly_indicator,Fonction du projet,function,True
+draw_quality_page_one,draw_pdf_footer,Fonction du projet,function,True
+draw_quality_page_one,draw_pdf_header,Fonction du projet,function,True
+draw_quality_page_one,pdf_box,Fonction du projet,function,True
+draw_quality_page_one,pdf_paragraph,Fonction du projet,function,True
+draw_quality_page_one,pdf_section_title,Fonction du projet,function,True
+draw_quality_page_one,pdf_text,Fonction du projet,function,True
+draw_quality_page_one,timezone,Classe importée,type,True
+draw_quality_page_two,ImageReader,Classe importée,type,True
+draw_quality_page_two,PAGE_WIDTH,Variable globale,float,True
+draw_quality_page_two,PDF_CONTENT_WIDTH,Variable globale,float,True
+draw_quality_page_two,PDF_MARGIN,Variable globale,float,True
+draw_quality_page_two,REFERENCE_IMAGES_DIR,Variable globale,PosixPath,True
+draw_quality_page_two,datetime,Classe importée,type,True
+draw_quality_page_two,draw_pdf_footer,Fonction du projet,function,True
+draw_quality_page_two,draw_pdf_header,Fonction du projet,function,True
+draw_quality_page_two,pdf_box,Fonction du projet,function,True
+draw_quality_page_two,pdf_paragraph,Fonction du projet,function,True
+draw_quality_page_two,pdf_section_title,Fonction du projet,function,True
+draw_quality_page_two,pdf_text,Fonction du projet,function,True
+draw_quality_page_two,timezone,Classe importée,type,True
+generate_complete_quality_pdf,A4,Variable globale,tuple,True
+generate_complete_quality_pdf,PDF_PROVISIONAL_DIR,Variable globale,PosixPath,True
+generate_complete_quality_pdf,PDF_SIMULATION_DIR,Variable globale,PosixPath,True
+generate_complete_quality_pdf,PDF_VALIDATED_DIR,Variable globale,PosixPath,True
+generate_complete_quality_pdf,canvas,Bibliothèque,module,True
+generate_complete_quality_pdf,datetime,Classe importée,type,True
+generate_complete_quality_pdf,draw_quality_page_one,Fonction du projet,function,True
+generate_complete_quality_pdf,draw_quality_page_two,Fonction du projet,function,True
+generate_complete_quality_pdf,io,Bibliothèque,module,True
+generate_complete_quality_pdf,os,Bibliothèque,module,True
+generate_complete_quality_pdf,psutil,Bibliothèque,module,True
+generate_complete_quality_pdf,pymupdf,Bibliothèque,module,True
+generate_complete_quality_pdf,time,Bibliothèque,module,True
+generate_complete_quality_pdf,timezone,Classe importée,type,True
+generate_correction_pdf,A4,Variable globale,tuple,True
+generate_correction_pdf,PDF_CORRECTIONS_DIR,Variable globale,PosixPath,True
+generate_correction_pdf,Path,Classe importée,type,True
+generate_correction_pdf,canvas,Bibliothèque,module,True
+generate_correction_pdf,datetime,Classe importée,type,True
+generate_correction_pdf,draw_correction_pdf_page,Fonction du projet,function,True
+generate_correction_pdf,io,Bibliothèque,module,True
+generate_correction_pdf,os,Bibliothèque,module,True
+generate_correction_pdf,psutil,Bibliothèque,module,True
+generate_correction_pdf,pymupdf,Bibliothèque,module,True
+generate_correction_pdf,time,Bibliothèque,module,True
+generate_correction_pdf,timezone,Classe importée,type,True
+generate_fallback_interpretation,apply_quality_rules,Fonction du projet,function,True
+generate_quality_interpretation_v3,build_quality_prompt_v3,Fonction du projet,function,True
+generate_quality_interpretation_v3,llm,À identifier,Inconnu,False
+generate_quality_interpretation_v3,process,Variable globale,Process,True
+generate_quality_interpretation_v3,time,Bibliothèque,module,True
+get_detection_image_path,PROJECT_ROOT,Variable globale,PosixPath,True
+get_detection_image_path,Path,Classe importée,type,True
+get_detection_image_path,pd,Bibliothèque,module,True
+matches_allowed_pattern,re,Bibliothèque,module,True
+normalize_detection_results,comparison_columns,Variable globale,list,True
+normalize_detection_results,pd,Bibliothèque,module,True
+normalize_pdf_text,re,Bibliothèque,module,True
+normalize_pdf_text,unicodedata,Bibliothèque,module,True
+normalize_quality_text,re,Bibliothèque,module,True
+normalize_quality_text,unicodedata,Bibliothèque,module,True
+normalize_verifier_text,re,Bibliothèque,module,True
+normalize_verifier_text,unicodedata,Bibliothèque,module,True
+pdf_box,PDF_COLORS,Variable globale,dict,True
+pdf_paragraph,PAGE_HEIGHT,Variable globale,float,True
+pdf_paragraph,PDF_COLORS,Variable globale,dict,True
+pdf_paragraph,Paragraph,Classe importée,type,True
+pdf_paragraph,ParagraphStyle,Classe importée,type,True
+pdf_paragraph,escape,Objet appelable,function,True
+pdf_section_title,PDF_COLORS,Variable globale,dict,True
+pdf_section_title,PDF_MARGIN,Variable globale,float,True
+pdf_section_title,pdf_text,Fonction du projet,function,True
+pdf_text,PDF_COLORS,Variable globale,dict,True
+preview_quality_pdf,PDF_PREVIEW_DIR,Variable globale,PosixPath,True
+preview_quality_pdf,PILImage,Bibliothèque,module,True
+preview_quality_pdf,Path,Classe importée,type,True
+preview_quality_pdf,io,Bibliothèque,module,True
+preview_quality_pdf,pymupdf,Bibliothèque,module,True
+remove_final_punctuation,re,Bibliothèque,module,True
+save_provisional_report,PROVISIONAL_REPORTS_DIR,Variable globale,PosixPath,True
+save_provisional_report,convert_json_value,Fonction du projet,function,True
+save_provisional_report,datetime,Classe importée,type,True
+save_provisional_report,json,Bibliothèque,module,True
+save_provisional_report,timezone,Classe importée,type,True
+split_quality_sentences,re,Bibliothèque,module,True
+validate_quality_report,ALLOWED_DECISIONS,Variable globale,set,True
+validate_quality_report,datetime,Classe importée,type,True
+validate_quality_report,deepcopy,Objet appelable,function,True
+validate_quality_report,timezone,Classe importée,type,True
+validate_quality_report,uuid4,Objet appelable,function,True
+verify_conclusion_sentence,matches_allowed_pattern,Fonction du projet,function,True
+verify_conclusion_sentence,remove_final_punctuation,Fonction du projet,function,True
+verify_llm_interpretation,apply_quality_rules,Fonction du projet,function,True
+verify_llm_interpretation,generate_fallback_interpretation,Fonction du projet,function,True
+verify_llm_interpretation,normalize_quality_text,Fonction du projet,function,True
+verify_llm_interpretation,re,Bibliothèque,module,True
+verify_llm_interpretation_v2,CERTAINTY_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,FORBIDDEN_ACTION_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,FORBIDDEN_DEFECT_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,FORBIDDEN_LOCATION_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,FORBIDDEN_SEVERITY_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,NEGATIVE_VALIDATION_PATTERNS,Variable globale,list,True
+verify_llm_interpretation_v2,apply_quality_rules,Fonction du projet,function,True
+verify_llm_interpretation_v2,contains_pattern,Fonction du projet,function,True
+verify_llm_interpretation_v2,deepcopy,Objet appelable,function,True
+verify_llm_interpretation_v2,detect_repetition,Fonction du projet,function,True
+verify_llm_interpretation_v2,generate_fallback_interpretation,Fonction du projet,function,True
+verify_llm_interpretation_v2,normalize_verifier_text,Fonction du projet,function,True
+verify_llm_interpretation_v2,re,Bibliothèque,module,True
+verify_llm_interpretation_v2,split_quality_sentences,Fonction du projet,function,True
+verify_llm_interpretation_v2,verify_conclusion_sentence,Fonction du projet,function,True
+verify_llm_interpretation_v2,verify_score_sentence,Fonction du projet,function,True
+verify_saved_quality_pdf,A4,Variable globale,tuple,True
+verify_saved_quality_pdf,PAGE_HEIGHT,Variable globale,float,True
+verify_saved_quality_pdf,PAGE_WIDTH,Variable globale,float,True
+verify_saved_quality_pdf,PDF_MARGIN,Variable globale,float,True
+verify_saved_quality_pdf,Path,Classe importée,type,True
+verify_saved_quality_pdf,hashlib,Bibliothèque,module,True
+verify_saved_quality_pdf,normalize_pdf_text,Fonction du projet,function,True
+verify_saved_quality_pdf,pymupdf,Bibliothèque,module,True
+verify_score_sentence,matches_allowed_pattern,Fonction du projet,function,True
+verify_score_sentence,remove_final_punctuation,Fonction du projet,function,True
+visualize_product_analysis,ASSISTANT_FIGURES_DIR,Variable globale,PosixPath,True
+visualize_product_analysis,Image,Bibliothèque,module,True
+visualize_product_analysis,PROJECT_ROOT,Variable globale,PosixPath,True
+visualize_product_analysis,plt,Bibliothèque,module,True

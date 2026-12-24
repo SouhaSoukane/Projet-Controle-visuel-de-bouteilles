@@ -1,0 +1,5 @@
+Composante,RAM_processus_Gio,Temps_chargement_et_test_s,Device
+Détecteur ResNet18 + k-NN,0.591,0.4776,CPU
+Avant chargement de Qwen,0.7117,,CPU
+Après chargement de Qwen,2.4796,3.195,CPU
+Après première inférence,2.4961,,CPU

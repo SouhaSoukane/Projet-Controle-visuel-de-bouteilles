@@ -1,0 +1,3 @@
+Produit,Controles_attendus,Controles_reussis_attendus,Controles_reussis_obtenus,Texte_accepte,Secours_utilise,Texte_final_identique,Tests_reussis,Nombre_tests,Reproductible,Temps_ms
+Conforme,16,13,13,False,True,True,12,12,True,16.210932000831235
+Défectueux,16,14,14,False,True,True,12,12,True,15.60927900209208

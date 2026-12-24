@@ -1,0 +1,158 @@
+{
+    "identification": {
+        "rapport_id": "QC-4C3D0B7151B6439D8EBB173CD5803388",
+        "date_analyse_utc": "2026-12-23T14:05:37.831576+00:00",
+        "type_rapport": "Contrôle qualité industriel"
+    },
+    "produit": {
+        "categorie": "Bouteille",
+        "image": "067.png",
+        "dimensions_originales": [
+            900,
+            900
+        ]
+    },
+    "systeme_detection": {
+        "modele": "ResNet18_kNN_Bottle",
+        "extracteur": "ResNet18",
+        "algorithme": "k-NN",
+        "distance": "Euclidienne",
+        "nombre_voisins": 5,
+        "nombre_references": 167,
+        "resolution_entree": [
+            224,
+            224
+        ],
+        "device": "cpu"
+    },
+    "resultats": {
+        "score_anomalie": 3.6389528274536134,
+        "seuil_decision": 5.1258111000061035,
+        "ecart_au_seuil": -1.4868582725524901,
+        "prediction": 0,
+        "decision_automatique": "Conforme",
+        "alerte_anomalie": false,
+        "temps_analyse_s": 0.7332449610003096
+    },
+    "justifications": {
+        "methode_calcul": "Moyenne des distances aux cinq voisins",
+        "distance_minimale": 3.5129048824310303,
+        "distance_maximale": 3.718851327896118,
+        "distance_moyenne": 3.6389528274536134,
+        "references": [
+            {
+                "rang": 1,
+                "reference_id": 80,
+                "image": "138.png",
+                "distance": 3.5129048824310303
+            },
+            {
+                "rang": 2,
+                "reference_id": 124,
+                "image": "079.png",
+                "distance": 3.5660288333892822
+            },
+            {
+                "rang": 3,
+                "reference_id": 18,
+                "image": "111.png",
+                "distance": 3.6932075023651123
+            },
+            {
+                "rang": 4,
+                "reference_id": 137,
+                "image": "002.png",
+                "distance": 3.7037715911865234
+            },
+            {
+                "rang": 5,
+                "reference_id": 82,
+                "image": "139.png",
+                "distance": 3.718851327896118
+            }
+        ]
+    },
+    "limites": {
+        "categorie_defaut_identifiee": false,
+        "localisation_defaut_disponible": false,
+        "probabilite_confiance_disponible": false
+    },
+    "validation_humaine": {
+        "statut": "En attente",
+        "decision_finale": null,
+        "operateur": null,
+        "commentaire": null,
+        "date_validation": null
+    },
+    "moteur_regles": {
+        "version": "1.0",
+        "regle_appliquee": "REGLE_01",
+        "coherence_numerique": true,
+        "interpretation": "Le score d'anomalie est inférieur au seuil de décision.",
+        "conclusion_automatique": "Le système de détection classe automatiquement le produit comme conforme.",
+        "action_recommandee": "Validation par un opérateur",
+        "recommandations": [
+            "Soumettre le résultat à la validation de l'opérateur.",
+            "Conserver les résultats de l'analyse pour assurer la traçabilité.",
+            "Effectuer une inspection complémentaire en cas de doute visuel."
+        ],
+        "restrictions": [
+            "Ne pas inventer une catégorie de défaut.",
+            "Ne pas inventer une localisation du défaut.",
+            "Ne pas attribuer une cause industrielle sans mesure complémentaire.",
+            "Ne pas produire un pourcentage de confiance non calibré.",
+            "Ne pas déduire la gravité du défaut à partir du score.",
+            "Ne pas prononcer une décision définitive à la place de l'opérateur."
+        ],
+        "validation_humaine_requise": true
+    },
+    "generation_llm": {
+        "utilise": false,
+        "modele": null,
+        "quantification": null,
+        "device": null,
+        "version_prompt": null,
+        "strategie": null,
+        "texte_original": null,
+        "tokens_entree": 0,
+        "tokens_generes": 0,
+        "temps_generation_s": 0.0,
+        "fin_generation": null,
+        "ram_processus_gio": null
+    },
+    "verification_llm": {
+        "effectuee": false,
+        "version": null,
+        "nombre_controles": 0,
+        "controles_reussis": 0,
+        "controles_echoues": [],
+        "details_controles": {},
+        "texte_accepte": null,
+        "mecanisme_secours_utilise": false
+    },
+    "interpretation_finale": {
+        "texte": "Le score d'anomalie est inférieur au seuil de décision. La bouteille est classée comme conforme par le système automatique, sous réserve de validation par un opérateur.",
+        "origine": "Moteur déterministe",
+        "action_recommandee": "Validation par un opérateur",
+        "recommandations": [
+            "Soumettre le résultat à la validation de l'opérateur.",
+            "Conserver les résultats de l'analyse pour assurer la traçabilité.",
+            "Effectuer une inspection complémentaire en cas de doute visuel."
+        ]
+    },
+    "tracabilite": {
+        "statut_rapport": "Provisoire",
+        "version_rapport": 1,
+        "date_creation_utc": "2026-12-23T14:05:37.833277+00:00",
+        "validation_obligatoire": true,
+        "decision_modifiee": null,
+        "historique": [],
+        "mode_fonctionnement": "rapide"
+    },
+    "performances": {
+        "temps_detection_s": 0.7332449610003096,
+        "temps_generation_llm_s": 0.0,
+        "temps_construction_rapport_s": 0.0011663439981930424,
+        "temps_total_avant_export_s": 0.7352918859978672
+    }
+}

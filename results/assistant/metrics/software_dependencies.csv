@@ -1,0 +1,15 @@
+Bibliotheque,Version,Categorie,Disponible
+torch,2.14.1+cpu,Application principale,True
+torchvision,0.29.1+cpu,Application principale,True
+numpy,2.4.6,Application principale,True
+pandas,2.2.3,Application principale,True
+scikit-learn,1.6.1,Application principale,True
+joblib,1.6.0,Application principale,True
+Pillow,13.0.0,Application principale,True
+matplotlib,3.10.0,Application principale,True
+psutil,5.9.5,Application principale,True
+reportlab,5.2.0,Application principale,True
+PyMuPDF,2.3,Application principale,True
+gradio,6.33.1,Application principale,True
+llama-cpp-python,,Génération linguistique,False
+huggingface-hub,1.33.0,Génération linguistique,True

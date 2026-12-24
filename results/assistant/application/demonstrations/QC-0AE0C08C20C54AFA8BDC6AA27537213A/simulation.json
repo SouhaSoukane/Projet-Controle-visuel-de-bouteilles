@@ -1,0 +1,176 @@
+{
+  "identification": {
+    "rapport_id": "QC-0AE0C08C20C54AFA8BDC6AA27537213A",
+    "date_analyse_utc": "2026-12-23T14:58:52.491997+00:00",
+    "type_rapport": "Contrôle qualité industriel"
+  },
+  "produit": {
+    "categorie": "Bouteille",
+    "image": "015.png",
+    "dimensions_originales": [
+      900,
+      900
+    ]
+  },
+  "systeme_detection": {
+    "modele": "ResNet18_kNN_Bottle",
+    "extracteur": "ResNet18",
+    "algorithme": "k-NN",
+    "distance": "Euclidienne",
+    "nombre_voisins": 5,
+    "nombre_references": 167,
+    "resolution_entree": [
+      224,
+      224
+    ],
+    "device": "cpu"
+  },
+  "resultats": {
+    "score_anomalie": 9.444367980957031,
+    "seuil_decision": 5.1258111000061035,
+    "ecart_au_seuil": 4.318556880950927,
+    "prediction": 1,
+    "decision_automatique": "Défectueux",
+    "alerte_anomalie": true,
+    "temps_analyse_s": 0.24046125299992127
+  },
+  "justifications": {
+    "methode_calcul": "Moyenne des distances aux cinq voisins",
+    "distance_minimale": 9.278748512268066,
+    "distance_maximale": 9.601044654846191,
+    "distance_moyenne": 9.444367980957031,
+    "references": [
+      {
+        "rang": 1,
+        "reference_id": 23,
+        "image": "036.png",
+        "distance": 9.278748512268066
+      },
+      {
+        "rang": 2,
+        "reference_id": 162,
+        "image": "114.png",
+        "distance": 9.282383918762207
+      },
+      {
+        "rang": 3,
+        "reference_id": 64,
+        "image": "032.png",
+        "distance": 9.510541915893555
+      },
+      {
+        "rang": 4,
+        "reference_id": 108,
+        "image": "152.png",
+        "distance": 9.549120903015137
+      },
+      {
+        "rang": 5,
+        "reference_id": 150,
+        "image": "122.png",
+        "distance": 9.601044654846191
+      }
+    ]
+  },
+  "limites": {
+    "categorie_defaut_identifiee": false,
+    "localisation_defaut_disponible": false,
+    "probabilite_confiance_disponible": false
+  },
+  "validation_humaine": {
+    "validation_id": "VAL-C55AAF91424348C4B4720412456C7000",
+    "statut": "Validation simulée",
+    "operateur": "op_test_001",
+    "decision_finale": "Défectueux",
+    "type_intervention": "Confirmation",
+    "commentaire": "",
+    "date_validation": "2026-12-23T14:59:20.799524+00:00",
+    "simulation": true
+  },
+  "moteur_regles": {
+    "version": "1.0",
+    "regle_appliquee": "REGLE_02",
+    "coherence_numerique": true,
+    "interpretation": "Le score d'anomalie atteint ou dépasse le seuil de décision.",
+    "conclusion_automatique": "Le système de détection signale une anomalie potentielle.",
+    "action_recommandee": "Inspection complémentaire",
+    "recommandations": [
+      "Effectuer une inspection visuelle complémentaire du produit.",
+      "Comparer le produit analysé avec les références conformes disponibles.",
+      "Soumettre le produit à une validation humaine avant toute décision définitive.",
+      "Documenter les observations de l'opérateur."
+    ],
+    "restrictions": [
+      "Ne pas inventer une catégorie de défaut.",
+      "Ne pas inventer une localisation du défaut.",
+      "Ne pas attribuer une cause industrielle sans mesure complémentaire.",
+      "Ne pas produire un pourcentage de confiance non calibré.",
+      "Ne pas déduire la gravité du défaut à partir du score.",
+      "Ne pas prononcer une décision définitive à la place de l'opérateur."
+    ],
+    "validation_humaine_requise": true
+  },
+  "generation_llm": {
+    "utilise": false,
+    "modele": null,
+    "quantification": null,
+    "device": null,
+    "version_prompt": null,
+    "strategie": null,
+    "texte_original": null,
+    "tokens_entree": 0,
+    "tokens_generes": 0,
+    "temps_generation_s": 0.0,
+    "fin_generation": null,
+    "ram_processus_gio": null
+  },
+  "verification_llm": {
+    "effectuee": false,
+    "version": null,
+    "nombre_controles": 0,
+    "controles_reussis": 0,
+    "controles_echoues": [],
+    "details_controles": {},
+    "texte_accepte": null,
+    "mecanisme_secours_utilise": false
+  },
+  "interpretation_finale": {
+    "texte": "Le score d'anomalie atteint ou dépasse le seuil de décision, ce qui signale une anomalie potentielle. Une inspection complémentaire et une validation humaine sont recommandées.",
+    "origine": "Moteur déterministe",
+    "action_recommandee": "Inspection complémentaire",
+    "recommandations": [
+      "Effectuer une inspection visuelle complémentaire du produit.",
+      "Comparer le produit analysé avec les références conformes disponibles.",
+      "Soumettre le produit à une validation humaine avant toute décision définitive.",
+      "Documenter les observations de l'opérateur."
+    ]
+  },
+  "tracabilite": {
+    "statut_rapport": "Validation simulée",
+    "version_rapport": 2,
+    "date_creation_utc": "2026-12-23T14:58:52.493433+00:00",
+    "validation_obligatoire": true,
+    "decision_modifiee": false,
+    "historique": [
+      {
+        "evenement_id": "VAL-C55AAF91424348C4B4720412456C7000",
+        "date_utc": "2026-12-23T14:59:20.799524+00:00",
+        "operateur": "op_test_001",
+        "type_intervention": "Confirmation",
+        "decision_automatique": "Défectueux",
+        "decision_finale": "Défectueux",
+        "decision_modifiee": false,
+        "commentaire": "",
+        "simulation": true
+      }
+    ],
+    "mode_fonctionnement": "rapide",
+    "date_derniere_modification_utc": "2026-12-23T14:59:20.799524+00:00"
+  },
+  "performances": {
+    "temps_detection_s": 0.24046125299992127,
+    "temps_generation_llm_s": 0.0,
+    "temps_construction_rapport_s": 0.0008916860001590976,
+    "temps_total_avant_export_s": 26.854030739000336
+  }
+}

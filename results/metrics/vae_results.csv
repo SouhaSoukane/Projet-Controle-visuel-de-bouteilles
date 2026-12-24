@@ -1,0 +1,2 @@
+scenario,roc_auc,average_precision,threshold,f1_score
+real_plus_vae,0.9906947890818858,0.9869313482216707,5.125811290740967,0.9508196721311475

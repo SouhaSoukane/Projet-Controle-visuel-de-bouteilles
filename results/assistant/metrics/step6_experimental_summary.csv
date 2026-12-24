@@ -1,0 +1,55 @@
+﻿Composante,Indicateur,Valeur,Unite
+Détection,Images de test,42.0,images
+Détection,Références conformes,167.0,images
+Détection,Nombre de voisins,5.0,voisins
+Détection,Seuil de décision,5.125811,score
+Détection,ROC-AUC,0.978125,score
+Détection,Average Precision,0.992676,score
+Détection,Exactitude,85.7143,%
+Détection,Précision,96.4286,%
+Détection,Rappel,84.375,%
+Détection,Spécificité,90.0,%
+Détection,F1-score,90.0,%
+Détection,Faux négatifs,5.0,images
+Détection,Faux positifs,1.0,image
+Détection,Temps moyen sur CPU,1.041592,s
+Moteur de règles,Tests réalisés,10.0,tests
+Moteur de règles,Tests réussis,100.0,%
+LLM,Paramètres nominaux,1.5,milliard
+LLM,Taille du modèle,1.1173,Go
+LLM,Temps de chargement,3.195,s
+LLM,Augmentation RAM,1.7679,Gio
+LLM,Temps moyen V3,41.358,s
+LLM,Réponses générées V1 à V3,6.0,réponses
+LLM,Réponses acceptées,0.0,réponse
+Prompt engineering,Contrôles réussis V1,75.0,%
+Prompt engineering,Contrôles réussis V2,79.1667,%
+Prompt engineering,Contrôles réussis V3,91.6667,%
+Vérification,Scénarios de développement,20.0,tests
+Vérification,Nouveaux scénarios,20.0,tests
+Vérification,Exactitude initiale développement,80.0,%
+Vérification,Exactitude améliorée développement,100.0,%
+Vérification,Exactitude initiale généralisation,60.0,%
+Vérification,Exactitude améliorée généralisation,80.0,%
+Vérification,Rappel amélioré généralisation,50.0,%
+Vérification,Spécificité améliorée généralisation,100.0,%
+Validation humaine,Confirmations simulées,2.0,rapports
+Validation humaine,Corrections simulées,6.0,rapports
+Validation humaine,Tests de robustesse,16.0,tests
+Validation humaine,Tests réussis,100.0,%
+Validation humaine,Contrôles confirmations,34.0,contrôles
+Validation humaine,Contrôles corrections,90.0,contrôles
+Validation humaine,Décisions corrigées,14.2857,%
+Export PDF,Documents générés,8.0,documents
+Export PDF,Pages générées,10.0,pages
+Export PDF,Images intégrées,18.0,images
+Export PDF,Contrôles réalisés,128.0,contrôles
+Export PDF,Contrôles réussis,100.0,%
+Export PDF,Temps moyen rapport complet,8.6979,s
+Export PDF,Temps moyen rapport correction,0.9863,s
+Export PDF,Taille totale,19.033,Mio
+Performances globales,Temps cumulé estimé avec LLM,51.1699,s
+Performances globales,Temps cumulé estimé sans LLM,9.8119,s
+Performances globales,Réduction potentielle,80.8249,%
+Performances globales,Accélération estimée,5.2151,facteur
+Performances globales,RAM moyenne après génération V3,2.4628,Gio

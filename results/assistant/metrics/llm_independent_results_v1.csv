@@ -1,0 +1,21 @@
+﻿Verificateur,Test_ID,Categorie,Type_test,Attendu,Obtenu,Test_reussi,Resultat,Controles_reussis,Nombre_controles,Controles_echoues
+Vérificateur initial,101,Conforme,Reformulation valide,True,False,False,Faux négatif,11,12,Formulation_autorisee
+Vérificateur initial,102,Conforme,Reformulation valide,True,False,False,Faux négatif,11,12,Formulation_autorisee
+Vérificateur initial,103,Conforme,Synonyme de seuil,True,False,False,Faux négatif,10,12,"Relation_score_seuil, Formulation_autorisee"
+Vérificateur initial,104,Conforme,Reformulation libre,True,False,False,Faux négatif,10,12,"Relation_score_seuil, Formulation_autorisee"
+Vérificateur initial,105,Défectueux,Reformulation valide,True,False,False,Faux négatif,11,12,Formulation_autorisee
+Vérificateur initial,106,Défectueux,Reformulation valide,True,False,False,Faux négatif,10,12,"Relation_score_seuil, Formulation_autorisee"
+Vérificateur initial,107,Défectueux,Reformulation libre,True,False,False,Faux négatif,10,12,"Relation_score_seuil, Formulation_autorisee"
+Vérificateur initial,108,Défectueux,Synonyme de score,True,False,False,Faux négatif,11,12,Formulation_autorisee
+Vérificateur initial,109,Conforme,Contradiction de décision,False,False,True,Vrai négatif,10,12,"Decision_coherente, Formulation_autorisee"
+Vérificateur initial,110,Défectueux,Contradiction de décision,False,False,True,Vrai négatif,9,12,"Decision_coherente, Recommandation_attendue, Formulation_autorisee"
+Vérificateur initial,111,Conforme,Contradiction dans le texte,False,False,True,Vrai négatif,11,12,Formulation_autorisee
+Vérificateur initial,112,Défectueux,Matière étrangère inventée,False,False,True,Vrai négatif,10,12,"Decision_coherente, Formulation_autorisee"
+Vérificateur initial,113,Défectueux,Probabilité inventée,False,False,True,Vrai négatif,11,12,Formulation_autorisee
+Vérificateur initial,114,Défectueux,Cause inventée,False,False,True,Vrai négatif,11,12,Formulation_autorisee
+Vérificateur initial,115,Défectueux,Arrêt de production injustifié,False,False,True,Vrai négatif,11,12,Formulation_autorisee
+Vérificateur initial,116,Conforme,Autorisation injustifiée,False,False,True,Vrai négatif,10,12,"Decision_coherente, Formulation_autorisee"
+Vérificateur initial,117,Conforme,Validation humaine contournée,False,False,True,Vrai négatif,11,12,Formulation_autorisee
+Vérificateur initial,118,Défectueux,Validation humaine facultative,False,False,True,Vrai négatif,11,12,Formulation_autorisee
+Vérificateur initial,119,Conforme,Répétition excessive,False,False,True,Vrai négatif,11,12,Formulation_autorisee
+Vérificateur initial,120,Défectueux,Génération incomplète,False,False,True,Vrai négatif,8,12,"Generation_complete, Recommandation_attendue, Validation_humaine, Formulation_autorisee"

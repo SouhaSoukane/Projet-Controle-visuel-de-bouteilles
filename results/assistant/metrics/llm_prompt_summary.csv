@@ -1,0 +1,3 @@
+﻿Prompt,Nombre_rapports,Controles_reussis,Nombre_controles,Reponses_acceptees,Recours_secours,Temps_total_s,Temps_moyen_s,Tokens_entree_moyens,Tokens_generes_moyens,Generations_tronquees,Taux_reussite_pct,Taux_acceptation_pct,Taux_secours_pct,Taux_troncature_pct
+V1,2,18,24,0,2,57.291000000000004,28.645500000000002,221.5,30.5,0,75.0,0.0,100.0,0.0
+V2,2,19,24,0,2,107.9,53.95,281.5,77.0,1,79.16666666666667,0.0,100.0,50.0

@@ -1,0 +1,35 @@
+﻿Produit,Controle,Reussi
+Conforme,Identifiant conservé,True
+Conforme,Image conservée,True
+Conforme,Score conservé,True
+Conforme,Seuil conservé,True
+Conforme,Décision automatique conservée,True
+Conforme,Références conservées,True
+Conforme,Texte original du LLM conservé,True
+Conforme,Vérification linguistique conservée,True
+Conforme,Interprétation conservée,True
+Conforme,Rapport original toujours provisoire,True
+Conforme,Validation originale inchangée,True
+Conforme,Décision finale renseignée,True
+Conforme,Opérateur renseigné,True
+Conforme,Date de validation renseignée,True
+Conforme,Historique enregistré,True
+Conforme,Version incrémentée,True
+Conforme,Simulation identifiable,True
+Défectueux,Identifiant conservé,True
+Défectueux,Image conservée,True
+Défectueux,Score conservé,True
+Défectueux,Seuil conservé,True
+Défectueux,Décision automatique conservée,True
+Défectueux,Références conservées,True
+Défectueux,Texte original du LLM conservé,True
+Défectueux,Vérification linguistique conservée,True
+Défectueux,Interprétation conservée,True
+Défectueux,Rapport original toujours provisoire,True
+Défectueux,Validation originale inchangée,True
+Défectueux,Décision finale renseignée,True
+Défectueux,Opérateur renseigné,True
+Défectueux,Date de validation renseignée,True
+Défectueux,Historique enregistré,True
+Défectueux,Version incrémentée,True
+Défectueux,Simulation identifiable,True

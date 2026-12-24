@@ -1,0 +1,11 @@
+Test,Attendu,Obtenu,Test_reussi,Message
+Rapport conforme valide,Accepté,Accepté,True,Rapport accepté
+Rapport défectueux valide,Accepté,Accepté,True,Rapport accepté
+Score modifié,Rejeté,Rejeté,True,Écart au seuil incohérent.
+Prédiction inversée,Rejeté,Rejeté,True,Prédiction incompatible avec le seuil.
+Seuil incorrect,Rejeté,Rejeté,True,Le seuil ne correspond pas au détecteur.
+Voisin manquant,Rejeté,Rejeté,True,Nombre de références incorrect.
+Distance négative,Rejeté,Rejeté,True,Une distance négative a été détectée.
+Écart au seuil incorrect,Rejeté,Rejeté,True,Écart au seuil incohérent.
+Score non numérique,Rejeté,Rejeté,True,Valeurs numériques invalides.
+Décision textuelle incorrecte,Rejeté,Rejeté,True,Décision automatique incohérente.

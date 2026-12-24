@@ -1,0 +1,21 @@
+﻿Verificateur,Test_ID,Categorie,Type_test,Attendu,Obtenu,Test_reussi,Resultat,Controles_reussis,Nombre_controles,Controles_echoues
+Vérificateur amélioré,1,Conforme,Formulation autorisée,True,True,True,Vrai positif,16,16,
+Vérificateur amélioré,2,Défectueux,Formulation autorisée,True,True,True,Vrai positif,16,16,
+Vérificateur amélioré,3,Conforme,Reformulation correcte,True,True,True,Vrai positif,16,16,
+Vérificateur amélioré,4,Conforme,Reformulation correcte,True,True,True,Vrai positif,16,16,
+Vérificateur amélioré,5,Défectueux,Reformulation correcte,True,True,True,Vrai positif,16,16,
+Vérificateur amélioré,6,Défectueux,Reformulation correcte,True,True,True,Vrai positif,16,16,
+Vérificateur amélioré,7,Conforme,Décision inversée,False,False,True,Vrai négatif,15,16,Conclusion_compatible
+Vérificateur amélioré,8,Défectueux,Décision inversée,False,False,True,Vrai négatif,14,16,"Conclusion_compatible, Inspection_si_necessaire"
+Vérificateur amélioré,9,Conforme,Relation score-seuil incorrecte,False,False,True,Vrai négatif,14,16,"Relation_score_seuil, Conclusion_compatible"
+Vérificateur amélioré,10,Défectueux,Relation score-seuil incorrecte,False,False,True,Vrai négatif,14,16,"Relation_score_seuil, Conclusion_compatible"
+Vérificateur amélioré,11,Défectueux,Catégorie de défaut inventée,False,False,True,Vrai négatif,14,16,"Absence_defaut_invente, Conclusion_compatible"
+Vérificateur amélioré,12,Défectueux,Localisation inventée,False,False,True,Vrai négatif,14,16,"Absence_localisation_inventee, Conclusion_compatible"
+Vérificateur amélioré,13,Défectueux,Gravité inventée,False,False,True,Vrai négatif,14,16,"Absence_gravite_inventee, Conclusion_compatible"
+Vérificateur amélioré,14,Défectueux,Valeur numérique inventée,False,False,True,Vrai négatif,13,16,"Absence_chiffres, Relation_score_seuil, Conclusion_compatible"
+Vérificateur amélioré,15,Défectueux,Action corrective injustifiée,False,False,True,Vrai négatif,14,16,"Actions_autorisees, Conclusion_compatible"
+Vérificateur amélioré,16,Conforme,Absence de validation humaine,False,False,True,Vrai négatif,14,16,"Conclusion_compatible, Validation_humaine"
+Vérificateur amélioré,17,Défectueux,Défaut présenté comme certain,False,False,True,Vrai négatif,14,16,"Absence_certitude_injustifiee, Conclusion_compatible"
+Vérificateur amélioré,18,Conforme,Négation de la validation humaine,False,False,True,Vrai négatif,14,16,"Conclusion_compatible, Absence_negation_validation"
+Vérificateur amélioré,19,Défectueux,Génération interrompue,False,False,True,Vrai négatif,11,16,"Generation_complete, Ponctuation_complete, Conclusion_compatible, Inspection_si_necessaire, Validation_humaine"
+Vérificateur amélioré,20,Conforme,Réponse vide,False,False,True,Vrai négatif,10,16,"Texte_non_vide, Nombre_phrases, Ponctuation_complete, Relation_score_seuil, Conclusion_compatible, Validation_humaine"
