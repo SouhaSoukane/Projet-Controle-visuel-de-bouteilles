@@ -1,4 +1,0 @@
-﻿Prompt,Strategie,Nombre_rapports,Controles_reussis,Nombre_controles,Taux_reussite_pct,Reponses_acceptees,Recours_secours,Temps_moyen_s,Temps_total_s,Tokens_entree_moyens,Tokens_generes_moyens,Generations_tronquees,Taux_acceptation_pct,Taux_secours_pct
-V1,Zero-shot initial,2,18,24,75.0,0,2,28.645446618999813,57.290893237999626,221.5,30.5,0,0.0,100.0
-V2,Zero-shot renforcé,2,19,24,79.16666666666667,0,2,53.95026443400002,107.90052886800004,281.5,77.0,1,0.0,100.0
-V3,Few-shot,2,22,24,91.66666666666667,0,2,41.35802466599989,82.71604933199978,330.5,49.0,0,0.0,100.0

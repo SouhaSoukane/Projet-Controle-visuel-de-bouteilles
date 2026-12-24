@@ -1,6 +1,0 @@
-Scenario,Total_voisins,Selections_synthetiques,Pourcentage_synthetique,References_synthetiques_distinctes,Images_concernees,Normales_concernees,Anomalies_concernees,Scores_modifies,Predictions_modifiees,Difference_max
-Réelles seules,415,0,0.0,0,0,0,0,0,0,0.0
-Réelles + DDPM 8,415,0,0.0,0,0,0,0,0,0,0.0
-Réelles + DDPM 50,415,0,0.0,0,0,0,0,0,0,0.0
-Réelles + DDPM 100,415,0,0.0,0,0,0,0,0,0,0.0
-Réelles + DDPM 150,415,0,0.0,0,0,0,0,0,0,0.0

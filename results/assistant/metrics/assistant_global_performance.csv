@@ -1,3 +1,0 @@
-﻿Produit,Image,Temps_detection_s,Temps_LLM_s,Temps_PDF_s,Temps_cumule_estime_s,Part_detection_pct,Part_LLM_pct,Part_PDF_pct,Texte_LLM_accepte,Secours_utilise,Origine_interpretation
-Conforme,067.png,1.0346019580001666,53.95090126000014,9.132413063000058,64.11791628100036,1.6135926087584718,84.1432541624673,14.243153228774226,False,True,Moteur déterministe
-Défectueux,015.png,1.1932359469999483,28.765148071999647,8.263483548000295,38.22186756699989,3.121867200518919,75.25835314450984,21.619779654971243,False,True,Moteur déterministe

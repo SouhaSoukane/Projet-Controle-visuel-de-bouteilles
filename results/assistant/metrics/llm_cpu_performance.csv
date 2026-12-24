@@ -1,2 +1,0 @@
-Modele,Quantification,Device,Threads_CPU,Contexte,Taille_modele_Go,Temps_chargement_s,Temps_inference_s,Tokens_entree,Tokens_generes,Tokens_totaux,Tokens_par_seconde,RAM_avant_Gio,RAM_apres_chargement_Gio,RAM_apres_inference_Gio
-Qwen2.5-1.5B-Instruct,Q4_K_M,CPU,2,4096,1.117320736,3.195017716000166,78.25132626200002,78,112,190,1.4312856452426523,0.7117080688476562,2.4795570373535156,2.496063232421875

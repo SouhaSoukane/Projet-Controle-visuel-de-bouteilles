@@ -1,3 +1,0 @@
-﻿Rapport_ID,Image,Decision_automatique,Score,Prompt,Texte_accepte,Origine_texte,Validation,Statut_rapport
-QC-9BAEAA3423F343BF83E0456DF900975B,067.png,Conforme,3.6389528274536134,V3,False,Moteur déterministe,En attente,Provisoire
-QC-9B700778BD8545AF90DD55D9A83A969B,015.png,Défectueux,9.444367980957031,V3,False,Moteur déterministe,En attente,Provisoire

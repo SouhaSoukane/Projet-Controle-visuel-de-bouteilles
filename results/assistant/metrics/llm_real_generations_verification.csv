@@ -1,7 +1,0 @@
-﻿Prompt,Produit,Accepte_initial,Accepte_ameliore,Controles_initiaux,Total_initial,Controles_ameliores,Total_ameliore,Secours_utilise,Origine_texte,Motifs_rejet
-V1,Conforme,False,False,10,12,14,16,True,Moteur déterministe,"Relation_score_seuil, Conclusion_compatible"
-V1,Défectueux,False,False,8,12,12,16,True,Moteur déterministe,"Actions_autorisees, Relation_score_seuil, Conclusion_compatible, Validation_humaine"
-V2,Conforme,False,False,8,12,11,16,True,Moteur déterministe,"Generation_complete, Nombre_phrases, Ponctuation_complete, Relation_score_seuil, Conclusion_compatible"
-V2,Défectueux,False,False,11,12,13,16,True,Moteur déterministe,"Nombre_phrases, Relation_score_seuil, Conclusion_compatible"
-V3,Conforme,False,False,11,12,13,16,True,Moteur déterministe,"Nombre_phrases, Relation_score_seuil, Conclusion_compatible"
-V3,Défectueux,False,False,11,12,14,16,True,Moteur déterministe,"Absence_certitude_injustifiee, Conclusion_compatible"

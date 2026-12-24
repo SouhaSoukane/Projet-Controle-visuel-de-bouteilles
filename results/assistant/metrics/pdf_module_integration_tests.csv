@@ -1,5 +1,0 @@
-Produit,Mode,Pages,Images,Taille_Kio,Temps_s,Controles,Reussis,Valide,Chemin
-Conforme,rapide,2,6,6349.1923828125,5.836064004000946,12,12,True,/content/drive/MyDrive/GenAI_Quality_Lab/results/assistant/reports/pdf/integration_tests/rapide/QC-9BAEAA3423F343BF83E0456DF900975B_v1_20261223_140140_902347.pdf
-Conforme,generatif,2,6,6349.20703125,8.760656356000254,12,12,True,/content/drive/MyDrive/GenAI_Quality_Lab/results/assistant/reports/pdf/integration_tests/generatif/QC-9BAEAA3423F343BF83E0456DF900975B_v1_20261223_140146_845936.pdf
-Défectueux,rapide,2,6,6381.919921875,5.635888185999647,12,12,True,/content/drive/MyDrive/GenAI_Quality_Lab/results/assistant/reports/pdf/integration_tests/rapide/QC-9B700778BD8545AF90DD55D9A83A969B_v1_20261223_140155_696471.pdf
-Défectueux,generatif,2,6,6381.93359375,6.616367426999204,12,12,True,/content/drive/MyDrive/GenAI_Quality_Lab/results/assistant/reports/pdf/integration_tests/generatif/QC-9B700778BD8545AF90DD55D9A83A969B_v1_20261223_140201_434474.pdf

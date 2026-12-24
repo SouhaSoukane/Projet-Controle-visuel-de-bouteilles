@@ -1,7 +1,0 @@
-﻿Prompt,Produit,Reussite_12_controles,Taux_12_controles_pct,Reussite_11_controles,Taux_11_controles_pct,Tous_les_11_controles_satisfaits,Formulation_autorisee,Acceptation_originale
-V1,Conforme,10,83.33333333333333,10,90.9090909090909,False,False,False
-V1,Défectueux,8,66.66666666666667,8,72.72727272727273,False,False,False
-V2,Conforme,8,66.66666666666667,8,72.72727272727273,False,False,False
-V2,Défectueux,11,91.66666666666667,11,100.0,True,False,False
-V3,Conforme,11,91.66666666666667,11,100.0,True,False,False
-V3,Défectueux,11,91.66666666666667,11,100.0,True,False,False

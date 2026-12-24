@@ -1,6 +1,0 @@
-Fonction,Trouvee,Occurrences,Versions_distinctes,Recuperation_non_ambigue
-analyze_product_image,True,1,1,True
-visualize_product_analysis,True,1,1,True
-build_quality_report_data,True,1,1,True
-build_quality_prompt_v3,True,1,1,True
-generate_quality_interpretation_v3,True,1,1,True

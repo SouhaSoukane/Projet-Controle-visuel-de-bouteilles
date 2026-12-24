@@ -1,7 +1,0 @@
-Chemin,Defaut,Classe_reelle,Prediction,Score_anomalie,Correct,Resultat,Ecart_au_seuil
-/content/drive/MyDrive/GenAI_Quality_Lab/data/bottle/test/broken_small/007.png,broken_small,1,0,4.286731624603272,False,Faux négatif,-0.8390794754028317
-/content/drive/MyDrive/GenAI_Quality_Lab/data/bottle/test/broken_small/014.png,broken_small,1,0,4.724361801147461,False,Faux négatif,-0.4014492988586422
-/content/drive/MyDrive/GenAI_Quality_Lab/data/bottle/test/broken_small/016.png,broken_small,1,0,4.727080917358398,False,Faux négatif,-0.39873018264770543
-/content/drive/MyDrive/GenAI_Quality_Lab/data/bottle/test/contamination/004.png,contamination,1,0,4.890627002716064,False,Faux négatif,-0.23518409729003942
-/content/drive/MyDrive/GenAI_Quality_Lab/data/bottle/test/contamination/019.png,contamination,1,0,4.4144792556762695,False,Faux négatif,-0.711331844329834
-/content/drive/MyDrive/GenAI_Quality_Lab/data/bottle/test/good/006.png,good,0,1,5.598408317565918,False,Faux positif,0.4725972175598141

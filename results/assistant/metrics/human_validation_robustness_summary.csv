@@ -1,8 +1,0 @@
-﻿Categorie,Nombre_tests,Tests_reussis,Rapports_preserves,Temps_moyen_ms,Tests_echoues,Taux_reussite_pct
-Confirmation,2,2,2,0.31396250051329844,0,100.0
-Correction,2,2,2,0.1093340006264043,0,100.0
-Décision,2,2,2,0.19720749969565077,0,100.0
-Identifiant,3,3,3,0.2460376660261924,0,100.0
-Intégrité,3,3,3,0.20351299948136634,0,100.0
-Justification,3,3,3,0.10771199958981015,0,100.0
-Paramètre,1,1,1,0.21408100110420492,0,100.0

@@ -1,3 +1,0 @@
-﻿Verificateur,Nombre_tests,Tests_reussis,Vrais_positifs,Vrais_negatifs,Faux_positifs,Faux_negatifs,Accuracy,Precision,Recall,Specificite,F1_score,Taux_acceptation_incorrecte_pct,Taux_rejet_injustifie_pct
-Vérificateur initial,20,12,0,12,0,8,0.6,0.0,0.0,1.0,0.0,0.0,100.0
-Vérificateur amélioré,20,16,4,12,0,4,0.8,1.0,0.5,1.0,0.6666666666666666,0.0,50.0

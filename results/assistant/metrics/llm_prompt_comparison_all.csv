@@ -1,7 +1,0 @@
-﻿Prompt,Strategie,Produit,Controles_reussis,Nombre_controles,Taux_reussite_pct,Accepte,Secours,Tokens_entree,Tokens_generes,Temps_s,Fin_generation,Tronquee
-V1,Zero-shot initial,Conforme,10,12,83.33333333333333,False,True,221,24,33.27868274600041,stop,False
-V1,Zero-shot initial,Défectueux,8,12,66.66666666666667,False,True,222,37,24.012210491999213,stop,False
-V2,Zero-shot renforcé,Conforme,8,12,66.66666666666667,False,True,280,80,78.66810860500027,length,True
-V2,Zero-shot renforcé,Défectueux,11,12,91.66666666666667,False,True,283,74,29.232420262999767,stop,False
-V3,Few-shot,Conforme,11,12,91.66666666666667,False,True,330,52,53.95090126000014,stop,False
-V3,Few-shot,Défectueux,11,12,91.66666666666667,False,True,331,46,28.765148071999647,stop,False

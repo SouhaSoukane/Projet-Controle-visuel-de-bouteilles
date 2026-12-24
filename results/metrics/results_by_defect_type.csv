@@ -1,5 +1,0 @@
-defect,nombre_images,correctement_detectees,taux_detection
-broken_large,10.0,10.0,1.0
-broken_small,11.0,8.0,0.7272727272727273
-contamination,11.0,9.0,0.8181818181818182
-good,10.0,9.0,0.9

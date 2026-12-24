@@ -1,4 +1,0 @@
-scenario,ROC_AUC,Average_Precision,F1_score,temps_detection_secondes
-Images réelles uniquement,0.9781,0.9927,0.9,0.004520613999678365
-Images réelles + VAE,0.9781,0.9927,0.9,0.004520613999678365
-Images réelles + DDPM,0.9781,0.9927,0.9,0.004520613999678365
